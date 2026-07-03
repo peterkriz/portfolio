@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="is-loading">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -673,9 +673,135 @@
   @media (prefers-reduced-motion: reduce) {
     .strip-track { animation: none; }
   }
+
+  /* ── SELECTION / SCROLLBAR / FOCUS ── */
+  ::selection { background: var(--lime); color: var(--ink); }
+  ::-webkit-scrollbar { width: 10px; }
+  ::-webkit-scrollbar-track { background: var(--ink); }
+  ::-webkit-scrollbar-thumb { background: var(--border); border-radius: 99px; border: 2px solid var(--ink); }
+  ::-webkit-scrollbar-thumb:hover { background: var(--lime-dim); }
+  html { scrollbar-color: var(--border) var(--ink); scrollbar-width: thin; }
+  a:focus-visible, button:focus-visible, .photo-frame:focus-visible {
+    outline: 2px solid var(--lime);
+    outline-offset: 3px;
+    border-radius: 4px;
+  }
+
+  /* ── FILM GRAIN ATMOSPHERE ── */
+  .grain {
+    position: fixed; inset: 0; z-index: 60;
+    pointer-events: none;
+    opacity: 0.045;
+    mix-blend-mode: overlay;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+
+  /* ── SCROLL REVEAL ── */
+  .reveal {
+    opacity: 0;
+    transform: translateY(28px);
+    transition: opacity 0.8s cubic-bezier(0.16,1,0.3,1), transform 0.8s cubic-bezier(0.16,1,0.3,1);
+  }
+  .reveal.in-view { opacity: 1; transform: translateY(0); }
+  .reveal-stagger.in-view .reveal-child { opacity: 1; transform: translateY(0); }
+  .reveal-child {
+    opacity: 0;
+    transform: translateY(22px);
+    transition: opacity 0.7s cubic-bezier(0.16,1,0.3,1), transform 0.7s cubic-bezier(0.16,1,0.3,1);
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .reveal, .reveal-child { opacity: 1; transform: none; transition: none; }
+  }
+
+  /* ── LOADER ── */
+  html.is-loading { overflow: hidden; }
+  #loader {
+    position: fixed; inset: 0; z-index: 999;
+    background: var(--ink);
+    display: flex; align-items: center; justify-content: center;
+    flex-direction: column; gap: 2rem;
+    transition: opacity 0.7s cubic-bezier(0.65,0,0.35,1), visibility 0.7s;
+  }
+  #loader.hide { opacity: 0; visibility: hidden; pointer-events: none; }
+  .loader-reel {
+    position: relative;
+    width: 168px; height: 168px;
+    display: flex; align-items: center; justify-content: center;
+  }
+  .loader-reel svg { width: 100%; height: 100%; transform: rotate(-90deg); }
+  .loader-track { fill: none; stroke: var(--border); stroke-width: 1.5; }
+  .loader-arc {
+    fill: none; stroke: var(--lime); stroke-width: 1.5;
+    stroke-linecap: round;
+    stroke-dasharray: 452;
+    stroke-dashoffset: 452;
+    transition: stroke-dashoffset 0.15s linear;
+  }
+  .loader-ticks circle { fill: var(--muted); opacity: 0.35; }
+  .loader-pct {
+    position: absolute;
+    font-family: 'Syne', sans-serif;
+    font-weight: 800;
+    font-size: 1.9rem;
+    color: var(--parchment);
+    letter-spacing: -0.02em;
+    font-variant-numeric: tabular-nums;
+  }
+  .loader-pct span { color: var(--lime); font-size: 1.1rem; margin-left: 2px; }
+  .loader-caption {
+    font-family: 'Syne', sans-serif;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--muted);
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+  }
+  .loader-caption .dot { width: 5px; height: 5px; border-radius: 50%; background: var(--lime); animation: blink 1.4s ease-in-out infinite; }
+  .loader-frame-label {
+    position: absolute;
+    bottom: -2.6rem;
+    font-family: 'Syne', sans-serif;
+    font-size: 0.62rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    color: var(--lime);
+    opacity: 0.7;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    #loader { transition: none; }
+    .loader-arc { transition: none; }
+  }
+  @media (max-width: 600px) {
+    .loader-reel { width: 128px; height: 128px; }
+    .loader-pct { font-size: 1.5rem; }
+  }
 </style>
 </head>
 <body>
+
+<!-- LOADING SCREEN — film-leader countdown, matches the cinematography identity -->
+<div id="loader" role="status" aria-live="polite" aria-label="Loading page">
+  <div class="loader-reel">
+    <svg viewBox="0 0 168 168">
+      <circle class="loader-track" cx="84" cy="84" r="72"/>
+      <circle class="loader-arc" id="loaderArc" cx="84" cy="84" r="72"/>
+      <g class="loader-ticks">
+        <circle cx="84" cy="12" r="2"/>
+        <circle cx="156" cy="84" r="2"/>
+        <circle cx="84" cy="156" r="2"/>
+        <circle cx="12" cy="84" r="2"/>
+      </g>
+    </svg>
+    <div class="loader-pct" id="loaderPct">00<span>%</span></div>
+    <div class="loader-frame-label">REEL 01 — PARTHIV.K</div>
+  </div>
+  <div class="loader-caption"><span class="dot"></span>Developing frame</div>
+</div>
+
+<div class="grain" aria-hidden="true"></div>
 
 <!-- NAV -->
 <nav>
@@ -1122,7 +1248,6 @@
       Send a message
     </a>
     <a href="https://instagram.com/parthiv_kanhan" target="_blank" rel="noopener" class="contact-link">Instagram</a>
-    <!-- <a href="https://wa.me/+918129987152?text=Hi%20%2C%20Connect%20me" target="_blank" rel="noopener" class="contact-link">Whatsapp</a> -->
     <a href="https://www.linkedin.com/in/parthiv-kanhan" target="_blank" rel="noopener" class="contact-link">LinkedIn</a>
   </div>
 </div>
@@ -1219,6 +1344,128 @@
     const diff = touchStartX - e.changedTouches[0].screenX;
     if (Math.abs(diff) > 50) navigate(diff > 0 ? 1 : -1);
   });
+
+  /* ── LOADING SCREEN ──────────────────────────────────────────────
+     Film-leader countdown that ties back to the cinematography brief:
+     an SVG arc "develops" from 0 to 100%, tracking real asset load
+     progress blended with a minimum on-screen time so it never
+     feels like a flash. Reduced-motion users skip straight to 100%. */
+  (function () {
+    const loader   = document.getElementById('loader');
+    const arc      = document.getElementById('loaderArc');
+    const pctLabel = document.getElementById('loaderPct');
+    const CIRC     = 452; // 2 * PI * r(72), matches stroke-dasharray
+    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    let displayed = 0;
+    let target = 0;
+    let windowLoaded = false;
+    const minVisibleMs = reduceMotion ? 0 : 900;
+    const startTime = Date.now();
+
+    function paint(pct) {
+      const clamped = Math.max(0, Math.min(100, pct));
+      arc.style.strokeDashoffset = String(CIRC - (CIRC * clamped) / 100);
+      pctLabel.firstChild.textContent = String(Math.round(clamped)).padStart(2, '0');
+    }
+
+    function tick() {
+      // Ease displayed value toward target so the counter never jumps.
+      displayed += (target - displayed) * 0.12;
+      if (target - displayed < 0.3) displayed = target;
+      paint(displayed);
+
+      const elapsed = Date.now() - startTime;
+      const canFinish = windowLoaded && elapsed >= minVisibleMs;
+
+      if (canFinish && displayed >= 99.5) {
+        paint(100);
+        loader.classList.add('hide');
+        document.documentElement.classList.remove('is-loading');
+        setTimeout(() => loader.remove(), 750);
+        return;
+      }
+      requestAnimationFrame(tick);
+    }
+
+    // Advance target toward (but not touching) 90% while resources load.
+    let progressTimer = setInterval(() => {
+      if (target < 90) target += (90 - target) * 0.08 + 0.4;
+    }, 90);
+
+    window.addEventListener('load', () => {
+      windowLoaded = true;
+      clearInterval(progressTimer);
+      target = 100;
+    });
+
+    if (reduceMotion) {
+      target = 100; windowLoaded = true;
+      paint(100);
+      loader.classList.add('hide');
+      document.documentElement.classList.remove('is-loading');
+      setTimeout(() => loader.remove(), 400);
+    } else {
+      requestAnimationFrame(tick);
+    }
+
+    // Safety net: never let the loader trap a visitor if something hangs.
+    setTimeout(() => {
+      windowLoaded = true;
+      target = 100;
+    }, 6000);
+  })();
+
+  /* ── SCROLL REVEAL ── */
+  (function () {
+    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (reduceMotion) return;
+
+    const groups = [
+      { selector: '.case-card', parentStagger: true },
+      { selector: '.tl-item', parentStagger: true },
+      { selector: '.tool-pill', parentStagger: true },
+      { selector: '.video-card', parentStagger: true },
+      { selector: '.section-label', parentStagger: false },
+      { selector: '.section-title', parentStagger: false },
+      { selector: '.skills-intro', parentStagger: false },
+      { selector: '.section-sub', parentStagger: false },
+      { selector: '.stats-row', parentStagger: false }
+    ];
+
+    const targets = [];
+    groups.forEach(g => {
+      document.querySelectorAll(g.selector).forEach((el, i) => {
+        el.classList.add('reveal');
+        el.style.transitionDelay = g.parentStagger ? `${Math.min(i, 6) * 0.08}s` : '0s';
+        targets.push(el);
+      });
+    });
+
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('in-view');
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+
+    targets.forEach(el => io.observe(el));
+  })();
+
+  /* ── Subtle hero background-text parallax on pointer move ── */
+  (function () {
+    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const bgText = document.querySelector('.hero-bg-text');
+    if (reduceMotion || !bgText || window.matchMedia('(pointer: coarse)').matches) return;
+
+    document.querySelector('.hero').addEventListener('mousemove', (e) => {
+      const x = (e.clientX / window.innerWidth - 0.5) * 14;
+      const y = (e.clientY / window.innerHeight - 0.5) * 14;
+      bgText.style.transform = `translate(calc(-50% + ${x}px), calc(-50% + ${y}px))`;
+    });
+  })();
 </script>
 </body>
 </html>
