@@ -1,1524 +1,400 @@
 <!DOCTYPE html>
-<html lang="en" class="is-loading">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Parthiv K — Digital Marketing & Social Media & Creative Director</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Parthiv K — Digital Marketing &amp; Creative Direction, Kerala</title>
+<meta name="description" content="Parthiv K is a digital marketing manager, creative director and cinematographer in Kerala, India. Performance marketing, social growth, fashion film and photography.">
+<meta property="og:title" content="Parthiv K — Creative ideas. Measurable impact.">
+<meta property="og:description" content="Digital marketing × creative direction × filmmaking. Kerala, India.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="img.png">
+<meta name="theme-color" content="#F3F0E9">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
 <style>
-  :root {
-    --ink:      #0A0A0F;
-    --surface:  #141420;
-    --card:     #1C1C2A;
-    --border:   #2A2A3C;
-    --parchment:#F0EDE6;
-    --muted:    #7A7A90;
-    --lime:     #C8F135;
-    --lime-dim: #9EBF28;
-  }
+:root{--iv:#F3F0E9;--ink:#171717;--gr:#E8E5DD;--bk:#111;--ac:#C5F36A;--mut:#6b685f;--pad:clamp(1.25rem,4vw,3.5rem);--hd:'Space Grotesk',system-ui,sans-serif;--sf:'Instrument Serif',Georgia,serif}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!important}.lenis-stopped{overflow:hidden}
+body{background:var(--iv);color:var(--ink);font:400 1rem/1.6 'Inter',system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}a{color:inherit}button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+:focus-visible{outline:2px solid var(--ink);outline-offset:3px}.dk :focus-visible{outline-color:var(--ac)}
+.wrap{padding-inline:var(--pad);max-width:1600px;margin-inline:auto}
+section{padding-block:clamp(5rem,11vw,10rem);position:relative}
+.dk{background:var(--bk);color:var(--iv)}.gr{background:var(--gr)}
+h1,h2,h3{font-family:var(--hd);font-weight:600;letter-spacing:-.045em;line-height:.95}
+h2{font-size:clamp(2.4rem,6.6vw,6.2rem);max-width:15ch}
+em{font-family:var(--sf);font-style:italic;font-weight:400;letter-spacing:-.02em}
+.lbl{font:500 .72rem/1.3 'Inter';letter-spacing:.14em;text-transform:uppercase}
+.sh{display:flex;justify-content:space-between;gap:1rem;margin-bottom:clamp(2.5rem,6vw,5rem)}
+.lead{max-width:54ch;font-size:1.08rem;color:var(--mut)}.dk .lead{color:#b9b6ac}
+.w{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.12em;margin-bottom:-.12em}.w>span{display:inline-block}
+.btn{display:inline-flex;align-items:center;gap:.9rem;padding:1.05rem 1.6rem;border-radius:99px;font:600 .95rem var(--hd);letter-spacing:-.01em;background:var(--ink);color:var(--iv);text-decoration:none;transition:background .3s,color .3s}
+.btn svg{width:18px;transition:transform .3s}.btn:hover svg{transform:translateX(5px)}
+.btn.ac{background:var(--ac);color:var(--ink)}.btn.ac:hover{background:var(--iv)}
+.btn.ln{background:none;border:1.5px solid currentColor}.btn.ln:hover{background:var(--ink);color:var(--iv)}
+.dk .btn.ln:hover{background:var(--iv);color:var(--bk)}
+.fig{position:relative;overflow:hidden;background:var(--gr)}
+.fig img{width:100%;height:100%;object-fit:cover}
+.fig.p img{position:absolute;left:0;top:-8%;height:116%}
 
-  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-  html { scroll-behavior: smooth; }
-  body {
-    background: var(--ink);
-    color: var(--parchment);
-    font-family: 'Inter', sans-serif;
-    overflow-x: hidden;
-    -webkit-font-smoothing: antialiased;
-  }
+/* nav */
+.nav{position:fixed;inset:0 0 auto;z-index:60;transition:background .4s,border-color .4s;border-bottom:1px solid transparent}
+.nav.s{background:var(--iv);border-color:#17171722}
+.nav .wrap{display:flex;align-items:center;gap:2rem;height:72px}
+.logo{font:700 1.15rem var(--hd);letter-spacing:-.04em;text-decoration:none;margin-right:auto;position:relative;z-index:60}
+.navcta{display:none;padding:.7rem 1.2rem}.avail{display:none;align-items:center;gap:.55rem}.avail i{width:8px;height:8px;border-radius:50%;background:#2ea44f;animation:pl 2s infinite}
+@keyframes pl{50%{opacity:.3}}
+.links{display:none;gap:1.6rem;font-weight:500;font-size:.9rem}.links a{text-decoration:none;position:relative;padding-block:.3rem}
+.links a::after{content:'';position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--ink);transform:scaleX(0);transform-origin:left;transition:transform .3s}
+.links a.on::after,.links a:hover::after{transform:scaleX(1)}
+.mbtn{font:600 .9rem var(--hd);display:flex;gap:.6rem;align-items:center;position:relative;z-index:60}
+.mbtn i{width:22px;height:9px;border-block:2px solid currentColor;transition:transform .3s}
+.menu-open .nav{background:transparent;border-color:transparent}.menu-open .mbtn,.menu-open .logo{color:var(--iv)}.menu-open .mbtn i{transform:rotate(90deg)}
+#menu{position:fixed;inset:0;z-index:55;background:var(--bk);color:var(--iv);clip-path:inset(0 0 100% 0);visibility:hidden;transition:clip-path .6s cubic-bezier(.76,0,.24,1),visibility 0s .6s;display:flex;flex-direction:column;justify-content:center;padding:6rem var(--pad) 2.5rem;gap:2rem}
+.menu-open #menu{clip-path:inset(0);visibility:visible;transition-delay:0s}
+#menu nav{display:flex;flex-direction:column}
+#menu nav a{font:600 clamp(2.4rem,8vw,5.5rem)/1.08 var(--hd);letter-spacing:-.05em;text-decoration:none;transition:color .2s,padding .3s}
+#menu nav a:hover{color:var(--ac);padding-left:1rem}
+#menu p{color:#b9b6ac}
 
-  /* ── NAV ── */
-  nav {
-    position: fixed;
-    top: 0; left: 0; right: 0;
-    z-index: 100;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 1.25rem 3rem;
-    backdrop-filter: blur(14px);
-    background: rgba(10,10,15,0.85);
-    border-bottom: 1px solid var(--border);
-  }
-  .nav-logo {
-    font-family: 'Syne', sans-serif;
-    font-weight: 800;
-    font-size: 1.1rem;
-    letter-spacing: 0.06em;
-    color: var(--parchment);
-  }
-  .nav-logo span { color: var(--lime); }
-  nav ul {
-    list-style: none;
-    display: flex;
-    gap: 2.5rem;
-  }
-  nav a {
-    text-decoration: none;
-    font-size: 0.85rem;
-    font-weight: 500;
-    color: var(--muted);
-    letter-spacing: 0.04em;
-    transition: color 0.2s;
-  }
-  nav a:hover { color: var(--parchment); }
+/* hero */
+.hero{min-height:100svh;padding:6rem 0 2rem;display:flex;flex-direction:column;overflow:hidden}
+.hero .wrap{width:100%;flex:1;display:flex;flex-direction:column;position:relative}
+.hero h1{font-size:clamp(3.2rem,15vw,12rem);line-height:.86;letter-spacing:-.06em;margin-block:1.2rem 2rem;position:relative;z-index:3;color:var(--iv);mix-blend-mode:difference}
+.hfig{aspect-ratio:4/5;position:relative;order:3;margin-bottom:1.5rem}
+.hfig .bg{position:absolute;inset:6% -4% 0 12%;background:var(--ac) url(hero-bg.jpg) center/cover;background-blend-mode:multiply;overflow:hidden}
+.hfig .pt{position:absolute;inset:0 6% 0 0;overflow:hidden}.hfig img{width:100%;height:112%;object-fit:cover;object-position:50% 20%}
+.tag{position:absolute;z-index:4;background:var(--iv);padding:.4rem .8rem;font:500 .7rem 'Inter';letter-spacing:.08em;text-transform:uppercase;border:1px solid var(--ink)}
+.t1{left:-2%;top:30%}.t2{right:0;top:52%}.t3{left:8%;bottom:8%}
+.badge{position:absolute;right:-1rem;top:-1.8rem;width:104px;z-index:5;animation:spin 24s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
+.hmeta{position:relative;z-index:2;max-width:34ch}.hmeta p{margin-bottom:1.5rem}
+.cta{display:flex;flex-wrap:wrap;gap:.75rem}
+.scr{display:none;position:absolute;left:0;bottom:0;align-items:center;gap:.8rem}.scr b{width:1px;height:48px;background:#17171733;position:relative;overflow:hidden}.scr b::after{content:'';position:absolute;inset:0;background:var(--ink);animation:sc 2s infinite}
+@keyframes sc{0%{transform:translateY(-100%)}100%{transform:translateY(100%)}}
 
-  /* Mobile hamburger */
-  .nav-toggle {
-    display: none;
-    background: none;
-    border: 1px solid var(--border);
-    color: var(--parchment);
-    padding: 0.45rem 0.7rem;
-    border-radius: 8px;
-    cursor: pointer;
-    font-size: 1.1rem;
-    line-height: 1;
-  }
-  .nav-mobile {
-    display: none;
-    position: fixed;
-    top: 60px; left: 0; right: 0;
-    background: rgba(10,10,15,0.97);
-    border-bottom: 1px solid var(--border);
-    padding: 1.5rem 2rem;
-    z-index: 99;
-    flex-direction: column;
-    gap: 1.5rem;
-  }
-  .nav-mobile.open { display: flex; }
-  .nav-mobile a {
-    text-decoration: none;
-    font-family: 'Syne', sans-serif;
-    font-size: 1.1rem;
-    font-weight: 700;
-    color: var(--parchment);
-    letter-spacing: 0.04em;
-  }
-  .nav-mobile a:hover { color: var(--lime); }
+/* flagship */
+.flag{padding-top:clamp(4rem,8vw,7rem)}
+.flag .top{display:grid;gap:2rem;margin-bottom:3rem}
+.flag h3{font-size:clamp(3rem,10vw,9.5rem);letter-spacing:-.06em}
+.flag .num{font:400 clamp(5rem,22vw,20rem)/.8 var(--sf);color:var(--ac);font-style:italic}
+.flag .fig{aspect-ratio:16/10;background:#1d1d1d}.flag .fig img{object-fit:contain;padding:4%}
+.flag .res{display:grid;gap:2rem;margin-top:3rem}
+.big{font:600 clamp(4rem,13vw,11rem)/.85 var(--hd);letter-spacing:-.07em;color:var(--ac)}
+.dl{display:grid;gap:1.4rem}.dl div{border-top:1px solid #ffffff30;padding-top:.8rem}.dl dt{color:#b9b6ac;margin-bottom:.35rem}.dl dd{font-size:1.05rem}
+.pills{display:flex;flex-wrap:wrap;gap:.45rem;margin-top:1.2rem}.pills span{border:1px solid currentColor;border-radius:99px;padding:.3rem .8rem;font-size:.8rem;font-weight:500}
+.proj{display:grid;gap:1.5rem;margin-top:clamp(4rem,9vw,8rem)}
+.proj .fig{aspect-ratio:4/3}.proj .fig img{object-fit:contain;padding:5%}
+.proj:hover .fig img{transform:scale(1.04)}.proj .fig img{transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.proj .n{font:400 clamp(4rem,12vw,9rem)/.8 var(--sf);font-style:italic}
+.proj h3{font-size:clamp(2rem,4.6vw,4.2rem);margin:1rem 0}
+.proj p{max-width:46ch;color:var(--mut)}.proj dl{margin-top:1.4rem}.proj dl div{display:flex;gap:1rem;border-top:1px solid #17171730;padding:.6rem 0}.proj dt{width:6.5rem;color:var(--mut);flex:none}
+.hl{display:inline-block;background:var(--ac);padding:.3rem .8rem;font-weight:600;margin-top:1rem}
 
-  /* ── HERO ── */
-  .hero {
-    min-height: 100vh;
-    display: flex;
-    flex-direction: column;
-    justify-content: flex-end;
-    padding: 0 3rem 4rem;
-    position: relative;
-    overflow: hidden;
-  }
-  .hero-bg-text {
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50%);
-    font-family: 'Syne', sans-serif;
-    font-size: clamp(8rem, 22vw, 22rem);
-    font-weight: 800;
-    color: transparent;
-    -webkit-text-stroke: 1px rgba(255,255,255,0.04);
-    white-space: nowrap;
-    pointer-events: none;
-    user-select: none;
-    letter-spacing: -0.04em;
-  }
-  .hero-eyebrow {
-    font-size: 0.8rem;
-    font-weight: 600;
-    letter-spacing: 0.15em;
-    text-transform: uppercase;
-    color: var(--lime);
-    margin-bottom: 1.5rem;
-    display: flex;
-    align-items: center;
-    gap: 0.75rem;
-    flex-wrap: wrap;
-  }
-  .hero-eyebrow::before {
-    content: '';
-    display: inline-block;
-    width: 32px;
-    height: 2px;
-    background: var(--lime);
-    flex-shrink: 0;
-  }
-  .hero-title {
-    font-family: 'Syne', sans-serif;
-    font-size: clamp(2.6rem, 8vw, 7.5rem);
-    font-weight: 800;
-    line-height: 0.92;
-    letter-spacing: -0.03em;
-    margin-bottom: 2.5rem;
-    position: relative;
-    z-index: 1;
-  }
-  .hero-title em { font-style: normal; color: var(--lime); }
-  .hero-bottom-row {
-    display: flex;
-    align-items: flex-end;
-    justify-content: space-between;
-    gap: 2rem;
-    position: relative;
-    z-index: 1;
-  }
-  .hero-desc {
-    max-width: 380px;
-    font-size: 1rem;
-    line-height: 1.7;
-    color: var(--muted);
-    font-weight: 400;
-  }
-  .hero-cta {
-    display: inline-flex;
-    align-items: center;
-    gap: 0.75rem;
-    background: var(--lime);
-    color: var(--ink);
-    font-family: 'Syne', sans-serif;
-    font-weight: 700;
-    font-size: 0.9rem;
-    letter-spacing: 0.04em;
-    text-decoration: none;
-    padding: 0.9rem 2rem;
-    border-radius: 100px;
-    transition: background 0.2s, transform 0.2s;
-    white-space: nowrap;
-    flex-shrink: 0;
-  }
-  .hero-cta:hover { background: #d6ff45; transform: translateY(-2px); }
+/* services */
+.svc{border-top:1px solid #17171740;position:relative;transition:background .3s}
+.svc:last-child{border-bottom:1px solid #17171740}
+.svc>button{width:100%;display:flex;align-items:baseline;gap:1rem;text-align:left;padding:1.6rem 0;position:relative;z-index:2}
+.svc .n{font:500 .8rem 'Inter';width:2rem;flex:none}
+.svc h3{font-size:clamp(1.8rem,5.4vw,5rem);transition:transform .4s}
+.svc .pm{margin-left:auto;font:400 2rem var(--hd);transition:transform .3s}
+.svc.open .pm{transform:rotate(45deg)}
+.pn{display:grid;grid-template-rows:0fr;transition:grid-template-rows .45s cubic-bezier(.4,0,.2,1)}.svc.open .pn{grid-template-rows:1fr}
+.pn>div{overflow:hidden}.pn p{padding:0 0 2rem 3rem;max-width:56ch;font-size:1.05rem;position:relative;z-index:2}
+.pv{display:none}
+@media(hover:hover){.svc:hover{background:var(--ac)}.svc:hover h3{transform:translateX(1.2rem)}}
 
-  /* ── TICKER ── */
-  .ticker-wrap {
-    overflow: hidden;
-    border-top: 1px solid var(--border);
-    border-bottom: 1px solid var(--border);
-    background: var(--surface);
-    padding: 1rem 0;
-  }
-  .ticker-track {
-    display: flex;
-    width: max-content;
-    animation: ticker 30s linear infinite;
-  }
-  .ticker-item {
-    display: flex;
-    align-items: center;
-    gap: 1rem;
-    padding: 0 3rem;
-    font-family: 'Syne', sans-serif;
-    font-size: 0.85rem;
-    font-weight: 600;
-    letter-spacing: 0.05em;
-    white-space: nowrap;
-    color: var(--muted);
-  }
-  .ticker-item strong { color: var(--lime); font-size: 1.05rem; }
-  .ticker-sep { width: 4px; height: 4px; background: var(--border); border-radius: 50%; }
-  @keyframes ticker {
-    0%   { transform: translateX(0); }
-    100% { transform: translateX(-50%); }
-  }
+/* films */
+.reel{position:relative;aspect-ratio:16/9;background:#000;overflow:hidden;width:100%;display:block}
+.reel img,.reel iframe,.vid img,.vid iframe{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border:0}
+.reel img{opacity:.7;transition:opacity .5s,transform 1.2s}.reel:hover img{opacity:.5;transform:scale(1.03)}
+.play{position:absolute;left:50%;top:50%;translate:-50% -50%;width:clamp(78px,11vw,128px);aspect-ratio:1;border-radius:50%;background:var(--ac);color:var(--ink);display:grid;place-items:center;font:600 .85rem var(--hd);transition:transform .3s}
+.reel:hover .play,.vid:hover .play{transform:scale(1.1)}
+.rt{position:absolute;left:var(--pad);bottom:1.4rem;right:var(--pad);display:flex;justify-content:space-between;align-items:end;gap:1rem;pointer-events:none}
+.rt h3{font-size:clamp(1.6rem,4vw,3.4rem)}
+.fgrid{display:grid;gap:2rem 1.2rem;margin-top:3.5rem}.fgrid>div{display:flex;flex-direction:column;min-width:0}
+.vid{display:block;position:relative;width:100%;aspect-ratio:16/9;background:#222;overflow:hidden;text-align:left}
+.vid img{opacity:.8;transition:transform .8s,opacity .4s}.vid:hover img{transform:scale(1.05);opacity:.6}
+.vid .play{width:64px;font-size:.7rem}
+.fc{margin-top:.7rem;display:flex;gap:.8rem;font-size:.95rem}.fc span{color:#b9b6ac;flex:none}
 
-  /* ── SECTION WRAPPER ── */
-  .section {
-    padding: 6rem 3rem;
-    max-width: 1280px;
-    margin: 0 auto;
-  }
-  .section-label {
-    font-size: 0.75rem;
-    font-weight: 600;
-    letter-spacing: 0.18em;
-    text-transform: uppercase;
-    color: var(--lime);
-    margin-bottom: 1rem;
-  }
-  .section-title {
-    font-family: 'Syne', sans-serif;
-    font-size: clamp(1.8rem, 4vw, 3.25rem);
-    font-weight: 800;
-    letter-spacing: -0.02em;
-    line-height: 1.1;
-    margin-bottom: 3.5rem;
-  }
-  .section-title em { font-style: normal; color: var(--lime); }
+/* instagram */
+.ig{display:grid;gap:3rem}
+.card{background:#fff;border:1px solid #17171722;max-width:460px;width:100%;justify-self:center}
+.ch{display:flex;align-items:center;gap:1.1rem;padding:1.3rem}
+.av{width:72px;height:72px;border-radius:50%;background:var(--bk);color:var(--ac);display:grid;place-items:center;font:700 1.5rem var(--hd);flex:none;outline:2px solid var(--ac);outline-offset:3px}
+.st{display:flex;flex:1;justify-content:space-around;text-align:center}.st b{display:block;font:600 1.15rem var(--hd)}.st span{font-size:.72rem;color:var(--mut)}
+.bio{padding:0 1.3rem 1rem;font-size:.9rem}
+.tabs{display:flex;border-top:1px solid #17171722}.tabs span{flex:1;text-align:center;padding:.7rem;font:500 .7rem 'Inter';letter-spacing:.1em}.tabs .on{border-bottom:2px solid var(--ink)}
+.tg{display:grid;grid-template-columns:repeat(3,1fr);gap:2px}
+.tile{aspect-ratio:9/14;background:hsl(var(--h) 25% 30%);position:relative;overflow:hidden}.tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.mets{display:grid;gap:1.5rem;margin:2.5rem 0}.mets div{border-top:1.5px solid var(--ink);padding-top:.8rem}.mets b{display:block;font:600 clamp(2.4rem,6vw,4.4rem)/1 var(--hd);letter-spacing:-.06em}.mets span{font-size:.9rem;color:var(--mut)}
 
-  /* ── CASE STUDIES ── */
-  .cases-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 1.5rem;
-  }
-  .case-card {
-    background: var(--card);
-    border: 1px solid var(--border);
-    border-radius: 20px;
-    overflow: hidden;
-    display: flex;
-    flex-direction: column;
-    transition: border-color 0.2s, transform 0.25s;
-  }
-  .case-card:hover { border-color: rgba(200,241,53,0.35); transform: translateY(-4px); }
-  .case-card.featured { grid-column: span 2; }
-  .case-visual {
-    width: 100%;
-    aspect-ratio: 16/9;
-    object-fit: cover;
-    display: block;
-    opacity: 0.85;
-    filter: saturate(0.7);
-    transition: filter 0.3s, opacity 0.3s;
-  }
-  .case-card:hover .case-visual { filter: saturate(1); opacity: 1; }
-  .case-body {
-    padding: 1.75rem;
-    flex: 1;
-    display: flex;
-    flex-direction: column;
-    gap: 0.75rem;
-  }
-  .case-tag { font-size: 0.72rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--lime); }
-  .case-name { font-family: 'Syne', sans-serif; font-size: 1.3rem; font-weight: 700; line-height: 1.25; }
-  .case-desc { font-size: 0.9rem; line-height: 1.65; color: var(--muted); flex: 1; }
-  .case-stats {
-    display: flex;
-    gap: 1.5rem;
-    padding-top: 1rem;
-    border-top: 1px solid var(--border);
-    margin-top: auto;
-    flex-wrap: wrap;
-  }
-  .stat-val { font-family: 'Syne', sans-serif; font-size: 1.4rem; font-weight: 800; color: var(--lime); line-height: 1; }
-  .stat-label { font-size: 0.75rem; color: var(--muted); margin-top: 0.25rem; }
+/* posters + photos */
+.pg{display:grid;grid-template-columns:repeat(6,1fr);gap:.9rem;align-items:start}
+.pg figure{cursor:zoom-in;position:relative}.pg .fig{width:100%}
+.pg figure:nth-child(1){grid-column:1/5}.pg figure:nth-child(1) .fig{aspect-ratio:4/5}
+.pg figure:nth-child(2){grid-column:5/7;margin-top:30%}.pg figure:nth-child(2) .fig{aspect-ratio:3/4}
+.pg figure:nth-child(3){grid-column:1/3}.pg figure:nth-child(3) .fig{aspect-ratio:1}
+.pg figure:nth-child(4){grid-column:3/7;margin-top:-6%}.pg figure:nth-child(4) .fig{aspect-ratio:5/4}
+.pg img,.mas img{transition:transform .8s cubic-bezier(.2,.7,.2,1)}.pg figure:hover img,.mas figure:hover img{transform:scale(1.05)}
+.pg figcaption,.mas figcaption{font:500 .72rem 'Inter';letter-spacing:.1em;text-transform:uppercase;margin-top:.6rem}
+.mas{columns:2;column-gap:.8rem}.mas figure{break-inside:avoid;margin-bottom:.8rem;position:relative;cursor:zoom-in;overflow:hidden}
+.mas img{width:100%;height:auto;background:#222;min-height:140px}
+.mas figcaption{position:absolute;left:.8rem;bottom:.6rem;margin:0;color:var(--iv);opacity:0;transform:translateY(8px);transition:.4s;text-shadow:0 1px 8px #000}
+.mas figure:hover figcaption,.mas figure:focus-visible figcaption{opacity:1;transform:none}
 
-  /* ── SKILLS ── */
-  .skills-layout {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 5rem;
-    align-items: start;
-  }
-  .skills-intro { font-size: 1.05rem; line-height: 1.75; color: var(--muted); margin-top: -0.5rem; }
-  .skills-intro strong { color: var(--parchment); }
-  .skill-list { display: flex; flex-direction: column; gap: 1rem; }
-  .skill-row { display: flex; align-items: center; gap: 1.25rem; }
-  .skill-name { font-size: 0.88rem; font-weight: 600; width: 160px; flex-shrink: 0; }
-  .skill-bar-track { flex: 1; height: 6px; background: var(--border); border-radius: 99px; overflow: hidden; }
-  .skill-bar-fill {
-    height: 100%;
-    background: var(--lime);
-    border-radius: 99px;
-    transform-origin: left;
-    animation: barGrow 1.2s cubic-bezier(0.16,1,0.3,1) both;
-    animation-delay: var(--delay, 0s);
-  }
-  @keyframes barGrow { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+/* poster marquee */
+.marq{overflow:hidden;width:100%;padding-bottom:1rem}
+.mtrack{display:flex;align-items:flex-start;width:max-content;animation:pmq 60s linear infinite;will-change:transform}
+.mtrack:hover,.mtrack:focus-within{animation-play-state:paused}
+.mtrack figure{flex:none;width:clamp(220px,26vw,380px);margin-right:1.2rem;cursor:zoom-in}
+.mtrack figure:nth-child(even){margin-top:clamp(1.5rem,4vw,3.5rem)}
+.mtrack .fig{min-height:240px}.mtrack img{height:auto;display:block;transition:transform .8s cubic-bezier(.2,.7,.2,1)}.mtrack figure:hover img{transform:scale(1.05)}
+.mtrack figcaption{font:500 .72rem 'Inter';letter-spacing:.1em;text-transform:uppercase;margin-top:.6rem}
+@keyframes pmq{to{transform:translateX(var(--shift,-50%))}}
+@media(prefers-reduced-motion:reduce){.mtrack{animation:none}.marq{overflow-x:auto}}
 
-  /* ── EXPERIENCE / TIMELINE ── */
-  .timeline { display: flex; flex-direction: column; gap: 0; }
-  .tl-item {
-    display: grid;
-    grid-template-columns: 140px 1fr;
-    gap: 2rem;
-    padding: 2.5rem 0;
-    border-bottom: 1px solid var(--border);
-    position: relative;
-  }
-  .tl-item:first-child { padding-top: 0; }
-  .tl-item:last-child { border-bottom: none; }
-  .tl-period { font-size: 0.8rem; font-weight: 500; color: var(--muted); padding-top: 0.35rem; letter-spacing: 0.04em; }
-  .tl-dot {
-    position: absolute;
-    left: calc(140px + 2rem - 5px);
-    top: 2.75rem;
-    width: 9px; height: 9px;
-    background: var(--lime);
-    border-radius: 50%;
-  }
-  .tl-item:first-child .tl-dot { top: 0.35rem; }
-  .tl-role { font-family: 'Syne', sans-serif; font-size: 1.05rem; font-weight: 700; margin-bottom: 0.15rem; }
-  .tl-org { font-size: 0.88rem; color: var(--lime-dim); font-weight: 500; margin-bottom: 0.65rem; }
-  .tl-desc { font-size: 0.9rem; line-height: 1.7; color: var(--muted); }
+/* about / timeline / contact */
+.ab{display:grid;gap:3rem}.ab .fig{aspect-ratio:4/5}
+.stats{display:flex;flex-wrap:wrap;gap:2rem 3rem;margin:2.5rem 0}.stats b{display:block;font:600 clamp(3rem,8vw,5.5rem)/.9 var(--hd);letter-spacing:-.07em}.stats span{font-size:.88rem;color:var(--mut)}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem;margin-top:.8rem}.chips span{border:1px solid var(--ink);border-radius:99px;padding:.35rem .9rem;font-size:.85rem;font-weight:500}
+.ab h4{font:500 .72rem 'Inter';letter-spacing:.14em;text-transform:uppercase;margin-top:1.8rem}
+.ab blockquote{font:400 clamp(1.5rem,3vw,2.2rem)/1.15 var(--sf);margin-top:2.5rem;padding-left:1.2rem;border-left:4px solid var(--ac)}
+.tl>div{display:grid;gap:.4rem;padding:2rem 0;border-top:1px solid #17171740}.tl>div:last-child{border-bottom:1px solid #17171740}
+.tl time{font:500 .8rem 'Inter';color:var(--mut)}.tl h3{font-size:clamp(1.6rem,3.6vw,2.8rem)}.tl p{font-size:1.02rem}
+.ct h2{font-size:clamp(3rem,11.5vw,11rem);max-width:12ch;letter-spacing:-.065em}.ct h2 em{color:var(--ac)}
+.cg{display:grid;gap:2rem;margin-top:4rem;padding-top:2rem;border-top:1px solid #ffffff30}.cg a{display:block;text-decoration:none;padding:.2rem 0;font:500 1.15rem var(--hd)}.cg a:hover{color:var(--ac)}.cg small{display:block;color:#b9b6ac;margin-bottom:.5rem;font:500 .72rem 'Inter';letter-spacing:.14em;text-transform:uppercase}
 
-  /* ── TOOLS ── */
-  .tools-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; }
-  .tool-pill {
-    background: var(--card);
-    border: 1px solid var(--border);
-    border-radius: 14px;
-    padding: 1.25rem 1.5rem;
-    display: flex;
-    align-items: center;
-    gap: 1rem;
-    transition: border-color 0.2s, background 0.2s;
-  }
-  .tool-pill:hover { background: var(--surface); border-color: rgba(200,241,53,0.3); }
-  .tool-abbr {
-    width: 36px; height: 36px;
-    border-radius: 8px;
-    background: rgba(200,241,53,0.1);
-    border: 1px solid rgba(200,241,53,0.2);
-    display: flex; align-items: center; justify-content: center;
-    font-family: 'Syne', sans-serif;
-    font-size: 0.7rem; font-weight: 800;
-    color: var(--lime); flex-shrink: 0;
-  }
-  .tool-name { font-size: 0.9rem; font-weight: 600; line-height: 1.25; }
-  .tool-cat { font-size: 0.72rem; color: var(--muted); margin-top: 0.15rem; }
+/* lightbox */
+#lb{position:fixed;inset:0;z-index:100;background:#111f;color:var(--iv);display:none;align-items:center;justify-content:center;flex-direction:column;gap:1rem;padding:4rem 1rem 3rem}
+#lb.open{display:flex}#lb img{max-width:100%;max-height:78svh;object-fit:contain}
+#lb button{position:absolute;border:1px solid #fff6;border-radius:99px;padding:.6rem 1.1rem;font:500 .85rem var(--hd)}#lb .x{top:1rem;right:1rem}#lb .pr{left:1rem;bottom:1rem}#lb .nx{right:1rem;bottom:1rem}
 
-  /* ── MEDIA TABS ── */
-  .media-tabs {
-    display: flex;
-    gap: 0.5rem;
-    margin-bottom: 2.5rem;
-    background: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: 100px;
-    padding: 0.35rem;
-    width: fit-content;
-  }
-  .tab-btn {
-    background: none; border: none;
-    padding: 0.55rem 1.5rem;
-    border-radius: 100px;
-    font-family: 'Inter', sans-serif;
-    font-size: 0.85rem; font-weight: 600;
-    color: var(--muted); cursor: pointer;
-    transition: all 0.2s;
-  }
-  .tab-btn.active { background: var(--lime); color: var(--ink); }
-  .media-panel { display: none; }
-  .media-panel.active { display: block; }
-
-  /* ── VIDEO GRID ── */
-  .video-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; margin-top: 1rem; }
-  .video-card { background: var(--card); border: 1px solid var(--border); border-radius: 18px; overflow: hidden; }
-  .video-card iframe { width: 100%; height: 220px; border: none; display: block; }
-  .video-card-label { padding: 1rem 1.25rem; font-size: 0.85rem; font-weight: 600; color: var(--muted); }
-
-  /* ── PHOTO SECTION ── */
-  .photo-section { padding: 6rem 3rem; max-width: 1280px; margin: 0 auto; }
-  .section-sub { font-size: 1rem; line-height: 1.7; color: var(--muted); max-width: 520px; margin-bottom: 3rem; }
-  .strip-wrapper {
-    position: relative; overflow: hidden;
-    border-radius: 20px; border: 1px solid var(--border);
-    background: var(--surface);
-  }
-  .strip-wrapper::before, .strip-wrapper::after {
-    content: ''; position: absolute;
-    top: 0; bottom: 0; width: 80px; z-index: 2; pointer-events: none;
-  }
-  .strip-wrapper::before { left: 0; background: linear-gradient(90deg, var(--surface), transparent); }
-  .strip-wrapper::after  { right: 0; background: linear-gradient(-90deg, var(--surface), transparent); }
-  .strip-track {
-    display: flex; width: max-content;
-    animation: scrollStrip 36s linear infinite;
-    padding: 1.5rem 0; gap: 1.25rem;
-  }
-  .strip-track:hover { animation-play-state: paused; }
-  @keyframes scrollStrip { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
-  .photo-frame {
-    position: relative; width: 260px; height: 190px; flex-shrink: 0;
-    border-radius: 14px; overflow: hidden;
-    border: 1px solid var(--border); cursor: pointer;
-    transition: border-color 0.25s, transform 0.25s;
-    background: var(--card);
-  }
-  .photo-frame:hover { border-color: rgba(200,241,53,0.5); transform: scale(1.04); z-index: 3; }
-  .photo-frame img {
-    width: 100%; height: 100%; object-fit: cover; display: block;
-    filter: brightness(0.85) saturate(0.85); transition: filter 0.3s;
-  }
-  .photo-frame:hover img { filter: brightness(1) saturate(1.1); }
-  .frame-overlay {
-    position: absolute; inset: 0;
-    background: linear-gradient(transparent 50%, rgba(10,10,15,0.85));
-    opacity: 0; transition: opacity 0.25s;
-    display: flex; align-items: flex-end; padding: 1rem;
-  }
-  .photo-frame:hover .frame-overlay { opacity: 1; }
-  .frame-caption { font-size: 0.8rem; font-style: italic; color: var(--parchment); }
-  .frame-num {
-    position: absolute; top: 10px; right: 12px;
-    font-family: 'Syne', sans-serif; font-size: 0.6rem; font-weight: 700;
-    color: var(--lime); letter-spacing: 0.1em; opacity: 0.7;
-  }
-  .scroll-hint {
-    display: flex; align-items: center; gap: 0.75rem;
-    margin-top: 1rem; margin-left: 0.25rem;
-    font-size: 0.72rem; font-weight: 600;
-    letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted);
-  }
-  .hint-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--lime); animation: blink 1.8s ease-in-out infinite; }
-  @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0.2; } }
-
-  /* ── STATS ROW ── */
-  .stats-row {
-    display: flex; gap: 0;
-    margin-top: 3rem;
-    border: 1px solid var(--border);
-    border-radius: 20px; overflow: hidden;
-    background: var(--card);
-  }
-  .stat-block { flex: 1; padding: 1.75rem 2rem; border-right: 1px solid var(--border); transition: background 0.2s; }
-  .stat-block:last-child { border-right: none; }
-  .stat-block:hover { background: var(--surface); }
-  .stats-row .stat-val { font-family: 'Syne', sans-serif; font-size: 1.6rem; font-weight: 800; color: var(--lime); line-height: 1; margin-bottom: 0.3rem; }
-  .stats-row .stat-label { font-size: 0.78rem; color: var(--muted); font-weight: 500; }
-
-  /* ── LIGHTBOX ── */
-  .lightbox {
-    display: none; position: fixed; inset: 0; z-index: 999;
-    background: rgba(10,10,15,0.96);
-    align-items: center; justify-content: center; flex-direction: column; gap: 1rem;
-  }
-  .lightbox.open { display: flex; }
-  .lightbox img { max-width: 88vw; max-height: 76vh; object-fit: contain; border-radius: 12px; border: 1px solid var(--border); }
-  .lb-caption { font-size: 0.95rem; font-style: italic; color: var(--muted); padding: 0 1rem; text-align: center; }
-  .lb-close {
-    position: absolute; top: 1.5rem; right: 2rem;
-    background: none; border: 1px solid var(--border); color: var(--muted);
-    font-family: 'Syne', sans-serif; font-size: 0.7rem; font-weight: 700;
-    letter-spacing: 0.15em; cursor: pointer; padding: 0.5rem 1rem; border-radius: 100px;
-    transition: all 0.2s;
-  }
-  .lb-close:hover { border-color: var(--lime); color: var(--lime); }
-  .lb-nav {
-    position: absolute; top: 50%; transform: translateY(-50%);
-    background: none; border: 1px solid var(--border); color: var(--parchment);
-    font-size: 1.4rem; cursor: pointer; width: 48px; height: 48px;
-    border-radius: 50%; display: flex; align-items: center; justify-content: center;
-    transition: all 0.2s;
-  }
-  .lb-nav:hover { border-color: var(--lime); color: var(--lime); }
-  .lb-prev { left: 1.5rem; }
-  .lb-next { right: 1.5rem; }
-
-  /* ── CONTACT / FOOTER ── */
-  .contact-band {
-    background: var(--surface);
-    border-top: 1px solid var(--border);
-    border-bottom: 1px solid var(--border);
-    padding: 5rem 3rem; text-align: center;
-  }
-  .contact-band h2 {
-    font-family: 'Syne', sans-serif;
-    font-size: clamp(2rem, 5vw, 4.5rem);
-    font-weight: 800; letter-spacing: -0.03em;
-    margin-bottom: 2rem; line-height: 1;
-  }
-  .contact-band h2 em { font-style: normal; color: var(--lime); }
-  .contact-links { display: flex; justify-content: center; gap: 1rem; flex-wrap: wrap; }
-  .contact-link {
-    display: inline-flex; align-items: center; gap: 0.6rem;
-    padding: 0.75rem 1.75rem; border-radius: 100px;
-    font-size: 0.88rem; font-weight: 600;
-    text-decoration: none; border: 1px solid var(--border);
-    color: var(--parchment); transition: all 0.2s;
-  }
-  .contact-link:hover { border-color: var(--lime); color: var(--lime); }
-  .contact-link.primary { background: var(--lime); border-color: var(--lime); color: var(--ink); }
-  .contact-link.primary:hover { background: #d6ff45; color: var(--ink); }
-
-  footer {
-    padding: 2rem 3rem;
-    display: flex; justify-content: space-between; align-items: center;
-    font-size: 0.78rem; color: var(--muted);
-  }
-  .full-divider { border: none; border-top: 1px solid var(--border); margin: 0; }
-
-  /* ── EXPERIENCE GRID ── */
-  .experience-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 5rem; align-items: start; }
-
-  /* ================================================================
-     RESPONSIVE — TABLET (max 900px)
-     ================================================================ */
-  @media (max-width: 900px) {
-    /* Nav */
-    nav { padding: 1rem 1.5rem; }
-    nav ul { display: none; }
-    .nav-toggle { display: block; }
-
-    /* Hero */
-    .hero { padding: 7rem 1.5rem 3.5rem; }
-    .hero-bottom-row { flex-direction: column; align-items: flex-start; gap: 1.5rem; }
-    .hero-cta { align-self: flex-start; }
-    .hero-desc { max-width: 100%; }
-
-    /* Sections */
-    .section { padding: 4rem 1.5rem; }
-    .photo-section { padding: 4rem 1.5rem; }
-
-    /* Cases */
-    .cases-grid { grid-template-columns: 1fr; }
-    .case-card.featured { grid-column: span 1; }
-
-    /* Skills */
-    .skills-layout { grid-template-columns: 1fr; gap: 2.5rem; }
-
-    /* Experience */
-    .experience-grid { grid-template-columns: 1fr; gap: 2.5rem; }
-    .tl-item { grid-template-columns: 90px 1fr; gap: 1.25rem; }
-    .tl-dot { left: calc(90px + 1.25rem - 5px); }
-
-    /* Tools */
-    .tools-grid { grid-template-columns: repeat(2, 1fr); }
-
-    /* Videos */
-    .video-grid { grid-template-columns: 1fr; }
-
-    /* Stats */
-    .stats-row { flex-wrap: wrap; }
-    .stat-block { flex: 1 1 40%; border-right: none; border-bottom: 1px solid var(--border); }
-    .stat-block:last-child { border-bottom: none; }
-
-    /* Photo frames */
-    .photo-frame { width: 200px; height: 148px; }
-
-    /* Contact/Footer */
-    .contact-band { padding: 4rem 1.5rem; }
-    footer { flex-direction: column; gap: 0.5rem; text-align: center; }
-  }
-
-  /* ================================================================
-     RESPONSIVE — MOBILE (max 600px)
-     ================================================================ */
-  @media (max-width: 600px) {
-    /* Nav */
-    nav { padding: 0.9rem 1.25rem; }
-    .nav-logo { font-size: 1rem; }
-
-    /* Hero */
-    .hero { padding: 6.5rem 1.25rem 3rem; }
-    .hero-title { font-size: clamp(2.2rem, 11vw, 3.5rem); margin-bottom: 2rem; line-height: 1; }
-    .hero-eyebrow { font-size: 0.7rem; letter-spacing: 0.1em; }
-    .hero-desc { font-size: 0.92rem; }
-    .hero-cta { padding: 0.8rem 1.5rem; font-size: 0.85rem; }
-
-    /* Ticker */
-    .ticker-item { padding: 0 1.5rem; font-size: 0.78rem; }
-
-    /* Sections */
-    .section { padding: 3rem 1.25rem; }
-    .photo-section { padding: 3rem 1.25rem; }
-    .section-title { margin-bottom: 2rem; }
-
-    /* Case cards */
-    .case-body { padding: 1.25rem; }
-    .case-name { font-size: 1.1rem; }
-    .case-stats { gap: 1rem; }
-    .stat-val { font-size: 1.2rem; }
-
-    /* Skill bars */
-    .skill-row { gap: 0.75rem; }
-    .skill-name { width: 120px; font-size: 0.82rem; }
-
-    /* Timeline — stack vertically */
-    .tl-item { grid-template-columns: 1fr; gap: 0.4rem; padding: 1.75rem 0; padding-left: 1.25rem; border-left: 2px solid var(--border); border-bottom: none; margin-bottom: 0; }
-    .tl-item:last-child { padding-bottom: 0; }
-    .tl-period { padding-top: 0; font-size: 0.75rem; }
-    .tl-dot { display: none; }
-    .tl-role { font-size: 1rem; }
-
-    /* Tools — 2 col on mobile */
-    .tools-grid { grid-template-columns: repeat(2, 1fr); gap: 0.75rem; }
-    .tool-pill { padding: 1rem; gap: 0.75rem; border-radius: 12px; }
-    .tool-name { font-size: 0.82rem; }
-    .tool-cat { font-size: 0.65rem; }
-    .tool-abbr { width: 30px; height: 30px; font-size: 0.65rem; }
-
-    /* Videos */
-    .video-grid { gap: 1rem; }
-    .video-card { border-radius: 14px; }
-    .video-card iframe { height: 200px; }
-    .video-card-label { padding: 0.75rem 1rem; font-size: 0.8rem; }
-
-    /* Media tabs */
-    .media-tabs { width: 100%; justify-content: center; }
-    .tab-btn { padding: 0.5rem 1rem; font-size: 0.8rem; }
-
-    /* Photo frames */
-    .photo-frame { width: 160px; height: 120px; }
-    .scroll-hint { font-size: 0.68rem; }
-
-    /* Stats row */
-    .stats-row { border-radius: 14px; }
-    .stat-block { flex: 1 1 100%; padding: 1.25rem 1.5rem; }
-
-    /* Contact */
-    .contact-band { padding: 3rem 1.25rem; }
-    .contact-links { gap: 0.75rem; }
-    .contact-link { padding: 0.65rem 1.25rem; font-size: 0.82rem; }
-
-    /* Footer */
-    footer { padding: 1.5rem 1.25rem; }
-
-    /* Section title on experience layout */
-    .section-title[style] { margin-bottom: 1rem !important; }
-  }
-
-  /* ================================================================
-     RESPONSIVE — SMALL MOBILE (max 400px)
-     ================================================================ */
-  @media (max-width: 400px) {
-    .hero-title { font-size: 2.2rem; }
-    .tools-grid { grid-template-columns: 1fr 1fr; gap: 0.6rem; }
-    .tool-pill { padding: 0.85rem 0.75rem; flex-direction: column; align-items: flex-start; gap: 0.5rem; }
-    .cases-grid { gap: 1rem; }
-    .case-body { padding: 1rem; }
-    .contact-link { padding: 0.6rem 1rem; font-size: 0.78rem; }
-  }
-
-  @media (prefers-reduced-motion: reduce) {
-    .strip-track { animation: none; }
-  }
-
-  /* ── SELECTION / SCROLLBAR / FOCUS ── */
-  ::selection { background: var(--lime); color: var(--ink); }
-  ::-webkit-scrollbar { width: 10px; }
-  ::-webkit-scrollbar-track { background: var(--ink); }
-  ::-webkit-scrollbar-thumb { background: var(--border); border-radius: 99px; border: 2px solid var(--ink); }
-  ::-webkit-scrollbar-thumb:hover { background: var(--lime-dim); }
-  html { scrollbar-color: var(--border) var(--ink); scrollbar-width: thin; }
-  a:focus-visible, button:focus-visible, .photo-frame:focus-visible {
-    outline: 2px solid var(--lime);
-    outline-offset: 3px;
-    border-radius: 4px;
-  }
-
-  /* ── FILM GRAIN ATMOSPHERE ── */
-  .grain {
-    position: fixed; inset: 0; z-index: 60;
-    pointer-events: none;
-    opacity: 0.045;
-    mix-blend-mode: overlay;
-    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
-  }
-
-  /* ── SCROLL REVEAL ── */
-  .reveal {
-    opacity: 0;
-    transform: translateY(28px);
-    transition: opacity 0.8s cubic-bezier(0.16,1,0.3,1), transform 0.8s cubic-bezier(0.16,1,0.3,1);
-  }
-  .reveal.in-view { opacity: 1; transform: translateY(0); }
-  .reveal-stagger.in-view .reveal-child { opacity: 1; transform: translateY(0); }
-  .reveal-child {
-    opacity: 0;
-    transform: translateY(22px);
-    transition: opacity 0.7s cubic-bezier(0.16,1,0.3,1), transform 0.7s cubic-bezier(0.16,1,0.3,1);
-  }
-  @media (prefers-reduced-motion: reduce) {
-    .reveal, .reveal-child { opacity: 1; transform: none; transition: none; }
-  }
-
-  /* ── LOADER ── */
-  html.is-loading { overflow: hidden; }
-  #loader {
-    position: fixed; inset: 0; z-index: 999;
-    background: var(--ink);
-    display: flex; align-items: center; justify-content: center;
-    flex-direction: column; gap: 2rem;
-    transition: opacity 0.7s cubic-bezier(0.65,0,0.35,1), visibility 0.7s;
-  }
-  #loader.hide { opacity: 0; visibility: hidden; pointer-events: none; }
-  .loader-reel {
-    position: relative;
-    width: 168px; height: 168px;
-    display: flex; align-items: center; justify-content: center;
-  }
-  .loader-reel svg { width: 100%; height: 100%; transform: rotate(-90deg); }
-  .loader-track { fill: none; stroke: var(--border); stroke-width: 1.5; }
-  .loader-arc {
-    fill: none; stroke: var(--lime); stroke-width: 1.5;
-    stroke-linecap: round;
-    stroke-dasharray: 452;
-    stroke-dashoffset: 452;
-    transition: stroke-dashoffset 0.15s linear;
-  }
-  .loader-ticks circle { fill: var(--muted); opacity: 0.35; }
-  .loader-pct {
-    position: absolute;
-    font-family: 'Syne', sans-serif;
-    font-weight: 800;
-    font-size: 1.9rem;
-    color: var(--parchment);
-    letter-spacing: -0.02em;
-    font-variant-numeric: tabular-nums;
-  }
-  .loader-pct span { color: var(--lime); font-size: 1.1rem; margin-left: 2px; }
-  .loader-caption {
-    font-family: 'Syne', sans-serif;
-    font-size: 0.72rem;
-    font-weight: 700;
-    letter-spacing: 0.22em;
-    text-transform: uppercase;
-    color: var(--muted);
-    display: flex;
-    align-items: center;
-    gap: 0.6rem;
-  }
-  .loader-caption .dot { width: 5px; height: 5px; border-radius: 50%; background: var(--lime); animation: blink 1.4s ease-in-out infinite; }
-  .loader-frame-label {
-    position: absolute;
-    bottom: -2.6rem;
-    font-family: 'Syne', sans-serif;
-    font-size: 0.62rem;
-    font-weight: 700;
-    letter-spacing: 0.1em;
-    color: var(--lime);
-    opacity: 0.7;
-  }
-  @media (prefers-reduced-motion: reduce) {
-    #loader { transition: none; }
-    .loader-arc { transition: none; }
-  }
-  @media (max-width: 600px) {
-    .loader-reel { width: 128px; height: 128px; }
-    .loader-pct { font-size: 1.5rem; }
-  }
+@media(min-width:860px){
+ .links,.avail{display:flex}.navcta{display:inline-flex}
+ #menu{flex-direction:row;align-items:flex-end;justify-content:space-between}
+ .hero h1{margin-top:2rem;max-width:11ch}
+ .hfig{position:absolute;right:var(--pad);top:0;bottom:0;width:36vw;max-width:620px;aspect-ratio:auto;order:0;margin:0}
+ .hmeta{margin-top:auto;padding-bottom:1rem}.scr{display:flex;left:auto;right:calc(36vw + 2rem);bottom:.5rem}.badge{width:130px;left:-65px;right:auto;top:auto;bottom:18%}
+ .flag .top{grid-template-columns:auto 1fr;align-items:end;gap:4rem}
+ .flag .res{grid-template-columns:1.1fr 1fr;gap:4rem;align-items:end}
+ .proj{grid-template-columns:repeat(12,1fr);gap:3rem;align-items:center}
+ .proj .fig{grid-column:1/8}.proj .tx{grid-column:9/13}
+ .proj.rev .fig{grid-column:6/13;grid-row:1}.proj.rev .tx{grid-column:1/5;grid-row:1}
+ .proj.sm .fig{grid-column:2/7}.proj.sm .tx{grid-column:8/13}
+ .pv{display:block;position:absolute;right:6rem;top:50%;width:230px;aspect-ratio:3/2;translate:0 -50%;opacity:0;scale:.92;object-fit:cover;pointer-events:none;transition:.4s;z-index:1}
+ .svc:hover .pv{opacity:1;scale:1}.svc>button{padding:2.2rem 0}
+ .fgrid{grid-template-columns:repeat(12,1fr);gap:2.5rem 1.5rem}
+ .fgrid .vid{aspect-ratio:auto;flex:none;height:clamp(180px,16vw,270px)}
+ .fgrid>div:nth-child(-n+2) .vid{height:clamp(260px,29vw,480px)}
+ .fgrid>div:nth-child(1){grid-column:span 7}.fgrid>div:nth-child(2){grid-column:span 5}
+ .fgrid>div:nth-child(n+3):nth-child(-n+5){grid-column:span 4}
+ .fgrid>div:nth-child(6),.fgrid>div:nth-child(7){grid-column:span 3}.fgrid>div:nth-child(8){grid-column:span 6}
+ .ig{grid-template-columns:1fr 1fr;align-items:center;gap:6rem}
+ .mas{columns:3;column-gap:1rem}.mas figure{margin-bottom:1rem}
+ .ab{grid-template-columns:5fr 6fr;gap:6rem;align-items:start}.ab .fig{position:sticky;top:6rem}
+ .tl>div{grid-template-columns:200px 1fr 1.2fr;gap:2rem;align-items:baseline}
+ .cg{grid-template-columns:repeat(3,1fr)}
+ #lb button{padding:.7rem 1.3rem}
+}
+@media(prefers-reduced-motion:reduce){.badge,.avail i,.scr b::after{animation:none}}
 </style>
 </head>
 <body>
 
-<!-- LOADING SCREEN — film-leader countdown, matches the cinematography identity -->
-<div id="loader" role="status" aria-live="polite" aria-label="Loading page">
-  <div class="loader-reel">
-    <svg viewBox="0 0 168 168">
-      <circle class="loader-track" cx="84" cy="84" r="72"/>
-      <circle class="loader-arc" id="loaderArc" cx="84" cy="84" r="72"/>
-      <g class="loader-ticks">
-        <circle cx="84" cy="12" r="2"/>
-        <circle cx="156" cy="84" r="2"/>
-        <circle cx="84" cy="156" r="2"/>
-        <circle cx="12" cy="84" r="2"/>
-      </g>
-    </svg>
-    <div class="loader-pct" id="loaderPct">00<span>%</span></div>
-   
+<header class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#top">PARTHIV K</a>
+  <span class="avail lbl"><i></i>Available for select projects</span>
+  <nav class="links" aria-label="Primary"><a href="#services">Services</a><a href="#films">Film</a><a href="#about">About</a></nav>
+  <a class="btn ac navcta" href="#contact">Let's talk</a>
+  <button class="mbtn" id="mbtn" aria-expanded="false" aria-controls="menu">Menu <i></i></button>
+</div></header>
+
+<div id="menu" aria-label="Menu">
+  <nav><a href="#services">Services</a><a href="#films">Film</a><a href="#posters">Posters</a><a href="#photography">Photography</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+  <p class="lbl">Kerala, India<br><span data-mail></span></p>
+</div>
+
+<main id="top">
+<section class="hero" aria-label="Introduction"><div class="wrap">
+  <p class="lbl">Digital marketing × Creative direction × Filmmaking</p>
+  <h1 data-split>Creative ideas. <em>Measurable</em> impact.</h1>
+  <div class="hfig" data-hero>
+    <div class="bg" data-hbg></div>
+    <div class="pt"><img src="img.png" alt="Portrait of Parthiv K" data-hpt></div>
+    <span class="tag t1">Social Media Platforms</span><span class="tag t2">Photography &amp; Cinematography</span><span class="tag t3">Digital Marketing</span>
+    <svg class="badge" viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="60" fill="#171717"/><defs><path id="cp" d="M60 60m-42 0a42 42 0 1 1 84 0a42 42 0 1 1-84 0"/></defs><text font-size="10.5" font-weight="600" fill="#C5F36A" letter-spacing="2.6" font-family="Space Grotesk,sans-serif"><textPath href="#cp">STRATEGY • STORY • SCREEN • IMPACT •</textPath></text></svg>
   </div>
-  <div class="loader-caption"><span class="dot"></span>Developing frame</div>
-</div>
+  <div class="hmeta">
+    <p>I build brands through strategic marketing, powerful visuals and content that moves people.</p>
+    <div class="cta"><a class="btn mag" href="#films">Explore my work <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn ln mag" href="#contact">Let's talk</a></div>
+  </div>
+  <div class="scr lbl" aria-hidden="true"><b></b>Scroll</div>
+</div></section>
 
-<div class="grain" aria-hidden="true"></div>
+<section id="services" class="gr"><div class="wrap">
+  <div class="sh"><span class="lbl">What I do</span></div>
+  <h2 data-split style="margin-bottom:4rem;max-width:18ch">From strategy to screen, I make brands <em>matter.</em></h2>
+  <div id="svcs">
+    <div class="svc"><button aria-expanded="false"><span class="n">01</span><h3>Social Media &amp; Content Strategy</h3><span class="pm" aria-hidden="true">+</span></button><div class="pn"><div><p>Social media management, reels, creative strategy, content planning and brand storytelling.</p></div></div></div>
+    <div class="svc"><button aria-expanded="false"><span class="n">02</span><h3>Performance Marketing</h3><span class="pm" aria-hidden="true">+</span></button><div class="pn"><div><p>Meta Ads, audience targeting, lead generation, analytics and campaign optimisation.</p></div></div></div>
+    <div class="svc"><button aria-expanded="false"><span class="n">03</span><h3>Film &amp; Photography &amp; Reels</h3><span class="pm" aria-hidden="true">+</span></button><div class="pn"><div><p>Fashion films, advertisements, documentaries, cinematography, photography and editing.</p></div></div></div>
+    <div class="svc"><button aria-expanded="false"><span class="n">04</span><h3>Creative Direction &amp; Poster Designs</h3><span class="pm" aria-hidden="true">+</span></button><div class="pn"><div><p>Campaign concepts, poster design, brand visuals, art direction and creative production.</p></div></div></div>
+  </div>
+</div></section>
 
-<!-- NAV -->
-<nav>
-  <div class="nav-logo">PARTHIV<span>.</span>K</div>
-  <ul>
-    <li><a href="#work">Work</a></li>
-    <li><a href="#experience">Experience</a></li>
-    <li><a href="#tools">Toolkit</a></li>
-    <li><a href="#media">Media</a></li>
-    <li><a href="#contact">Contact</a></li>
-  </ul>
-  <button class="nav-toggle" onclick="toggleMobileNav()" aria-label="Toggle menu">☰</button>
-</nav>
+<section id="films" class="dk" style="padding-top:0"><div style="padding-top:clamp(5rem,11vw,10rem)">
+  <div class="wrap"><div class="sh"><span class="lbl">Filmmaking &amp; showreel</span></div>
+  <h2 data-split style="margin-bottom:3rem;max-width:12ch">Stories told through <em>moving images.</em></h2></div>
+  <button class="reel" id="reel" aria-label="Play featured showreel"><img src="https://i.ytimg.com/vi/AN0CIOxuWwQ/maxresdefault.jpg" alt="" loading="lazy"><span class="play">Play</span><span class="rt"><h3>Featured showreel</h3><span class="lbl">Fashion film</span></span></button>
+  <div class="wrap"><div class="fgrid" id="fgrid"></div></div>
+</div></section>
 
-<!-- MOBILE NAV MENU -->
-<div class="nav-mobile" id="mobileNav">
-  <a href="#work" onclick="closeMobileNav()">Work</a>
-  <a href="#experience" onclick="closeMobileNav()">Experience</a>
-  <a href="#tools" onclick="closeMobileNav()">Toolkit</a>
-  <a href="#media" onclick="closeMobileNav()">Media</a>
-  <a href="#contact" onclick="closeMobileNav()">Contact</a>
-</div>
-
-<!-- HERO -->
-<section class="hero">
-  <div class="hero-bg-text" aria-hidden="true">PARTHIV</div>
-  <div class="hero-eyebrow">Digital Marketer &amp; Social Media Strategist &amp; Creative Director</div>
-  <h1 class="hero-title">
-    Building brands<br>
-    that move<br>
-    <em>people.</em>
-  </h1>
-  <div class="hero-bottom-row">
-    <p class="hero-desc">
-      Performance-driven content creator based in Kerala. Blending cinematic 
-      storytelling with measurable growth strategies across Meta, Google &amp; beyond.
-    </p>
-    <a href="#work" class="hero-cta">
-      View Work
-      <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M3 11L11 3M11 3H5M11 3V9" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
-    </a>
+<section id="posters" class="gr" style="padding-inline:0">
+  <div class="wrap">
+    <div class="sh"><span class="lbl">Poster design</span></div>
+    <h2 data-split style="margin-bottom:4rem">Visuals designed to <em>stop the scroll.</em></h2>
+  </div>
+  <div class="marq" aria-label="Poster carousel. Hover to pause.">
+    <div class="mtrack" id="mtrack">
+      <figure data-lb="p" tabindex="0"><div class="fig"><img src="Posters/poster1.jpg" alt="Poster design 1"></div><figcaption>Poster 01</figcaption></figure>
+      <figure data-lb="p" tabindex="0"><div class="fig"><img src="Posters/poster2.jpg" alt="Poster design 2"></div><figcaption>Poster 02</figcaption></figure>
+      <figure data-lb="p" tabindex="0"><div class="fig"><img src="Posters/poster3.jpg" alt="Poster design 3"></div><figcaption>Poster 03</figcaption></figure>
+      <figure data-lb="p" tabindex="0"><div class="fig"><img src="Posters/poster4.jpg" alt="Poster design 4"></div><figcaption>Poster 04</figcaption></figure>
+    </div>
   </div>
 </section>
 
-<!-- LIVE METRICS TICKER -->
-<<div class="ticker-wrap" aria-hidden="true">
-  <div class="ticker-track">
+<section id="photography" class="dk"><div class="wrap">
+  <div class="sh"><span class="lbl">Photography</span></div>
+  <h2 data-split style="margin-bottom:4rem">Behind every frame, <em>a story.</em></h2>
+  <div class="mas" id="mas"></div>
+</div></section>
 
-    <div class="ticker-item">
-      <strong>Creative Director</strong> · Commercial Films · Brand Campaigns
-      <div class="ticker-sep"></div>
-    </div>
-
-    <div class="ticker-item">
-      <strong>Digital Marketing Manager</strong> @ Vruthi India
-      <div class="ticker-sep"></div>
-    </div>
-
-    <div class="ticker-item">
-      <strong>1000+</strong> Customers Acquired
-      <div class="ticker-sep"></div>
-    </div>
-
-    <div class="ticker-item">
-      <strong>Best Marketing Head</strong> · South India Fashion Show
-      <div class="ticker-sep"></div>
-    </div>
-
-    <div class="ticker-item">
-      <strong>2</strong> Admission Batches Filled · Ivanios College
-      <div class="ticker-sep"></div>
-    </div>
-
-    <div class="ticker-item">
-      <strong>Photography</strong> · Cinematography · Visual Storytelling
-      <div class="ticker-sep"></div>
-    </div>
-
-    <div class="ticker-item">
-      <strong>Content Strategy</strong> · Creative Direction
-      <div class="ticker-sep"></div>
-    </div>
-
-    <div class="ticker-item">
-      <strong>Meta Ads</strong> · Google Ads
-      <div class="ticker-sep"></div>
-    </div>
-
-    <div class="ticker-item">
-      <strong>Fashion</strong> · Lifestyle · Commercial Advertising
-      <div class="ticker-sep"></div>
-    </div>
-
-    <div class="ticker-item">
-      <strong>5+</strong> Brands Managed
-      <div class="ticker-sep"></div>
-    </div>
-
-    <div class="ticker-item">
-      <strong>Creative Concepts</strong> → Production → Campaign Launch
-      <div class="ticker-sep"></div>
-    </div>
-
-    <div class="ticker-item">
-      <strong>Available for Creative Collaborations</strong>
-      <div class="ticker-sep"></div>
-    </div>
-
-  </div>
-</div>
-</div>
-
-<!-- MEDIA SHOWCASE — Docs & Ads -->
-<div id="media">
-  <div class="section">
-    <div class="section-label">Media / Direction & Cinematography</div>
-    <h2 class="section-title">Short Documentary &amp; Ad</h2>
-    <div class="media-tabs">
-      <button class="tab-btn active" onclick="switchTab(event,'youtube')">YouTube</button>
-    </div>
-    <div class="media-panel active" id="tab-youtube">
-      <div class="video-grid">
-        <div class="video-card">
-          <iframe src="https://www.youtube.com/embed/MWo8UYNV0xQ" title="Video 1" allowfullscreen loading="lazy"></iframe>
-          <div class="video-card-label">Manantheri Palayankodu Bhagavathy Kavu</div>
-        </div>
-        <div class="video-card">
-          <iframe src="https://www.youtube.com/embed/9NP5VscvEP0" title="Video 2" allowfullscreen loading="lazy"></iframe>
-          <div class="video-card-label">Life Through the Banana Fields of Mananthavady</div>
-        </div>
-        <div class="video-card">
-          <iframe src="https://www.youtube.com/embed/JTIH-qdCncI" title="Video 3" allowfullscreen loading="lazy"></iframe>
-          <div class="video-card-label">The Story of Alappuzha Beach
-</div>
-        </div>
-      </div>
-      <div class="video-grid" style="margin-top:1.25rem;">
-        <div class="video-card">
-          <iframe src="https://www.youtube.com/embed/ViWN90IcBM8?start=15" title="Video 4" allowfullscreen loading="lazy"></iframe>
-          <div class="video-card-label">Ignoring waste is easy</div>
-        </div>
-        <div class="video-card">
-          <iframe src="https://www.youtube.com/embed/YSek8rBJIKA?start=15" title="Video 5" allowfullscreen loading="lazy"></iframe>
-          <div class="video-card-label">Vruthi — Responsibility for Waste</div>
-        </div>
-          <div class="video-card">
-          <iframe src="https://www.youtube.com/embed/L_8Nf_pszAE?start=15" title="Video 5" allowfullscreen loading="lazy"></iframe>
-          <div class="video-card-label">Surendran lives a life most of us never see, A peaceful life</div>
-        </div>
-      </div>
-    </div>
-  </div>
-</div>
-
-<hr class="full-divider">
-
-<!-- MEDIA SHOWCASE — Fashion Films -->
-<div>
-  <div class="section">
-    <div class="section-label">Media / Direction & Cinematography</div>
-    <h2 class="section-title">Fashion Films</h2>
-    <div class="media-tabs">
-      <button class="tab-btn active">YouTube</button>
-    </div>
-    <div class="video-grid">
-      <div class="video-card">
-        <iframe src="https://www.youtube.com/embed/AN0CIOxuWwQ" title="Fashion Film 1" allowfullscreen loading="lazy"></iframe>
-        <div class="video-card-label">Fashion is more than what we wear — it is a language of identity, confidence, and expression.</div>
-      </div>
-      <div class="video-card">
-        <iframe src="https://www.youtube.com/embed/wYdvdJ7nAJI" title="Fashion Film 2" allowfullscreen loading="lazy"></iframe>
-        <div class="video-card-label">Every fashion film begins with a vision</div>
-      </div>
-    </div>
-  </div>
-</div>
-
-<hr class="full-divider">
-
-<!-- CASE STUDIES -->
-<div id="work">
-  <div class="section">
-    <div class="section-label"></div>
-    <h2 class="section-title">Experience</h2>
-    <div class="cases-grid">
-
-      <!-- Featured: Vruthi -->
-      <div class="case-card featured">
-        <img class="case-visual" src="./vruthi app.png.svg" alt="Vruthi App digital marketing dashboard">
-        <div class="case-body">
-          <span class="case-tag">Creative Director & Digital Marketing Manager</span>
-          <h3 class="case-name">Vruthi App — Waste management App</h3>
-          <p class="case-desc">Led end-to-end digital marketing, social media management, and content creation for Vruthi App. Managed Meta Ads, Google Ads, performance campaigns, creative direction, and brand storytelling, contributing to the acquisition of 900+ customers while driving brand growth and customer engagement.</p>
-          <div class="case-stats">
-            <div class="stat-block">
-              <div class="stat-val">1000+</div>
-              <div class="stat-label">Customers achieved within 3 months of digital presence</div>
-            </div>
-            <div class="stat-block">
-              <div class="stat-val">Brand Growth</div>
-              <div class="stat-label">Led end to end social media presence from scratch</div>
-            </div>
-            <div class="stat-block">
-              <div class="stat-val">Dec 2025</div>
-              <div class="stat-label">Ongoing · Present</div>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- South India Fashion Show -->
-      <div class="case-card">
-        <img class="case-visual" src="./Black and Red Mask Photo Drama Theater Poster.svg" alt="South India Fashion Show">
-        <div class="case-body">
-          <span class="case-tag">Freelance Creative Director & Digital Marketing Head</span>
-          <h3 class="case-name">South India Fashion Show 2025</h3>
-          <p class="case-desc">Managed digital marketing, social media management, and content creation for the South India Fashion Show. Led branding, fashion film production, promotional campaigns, and audience engagement, earning the Best Digital Marketing Head award.</p>
-          <div class="case-stats">
-            <div class="stat-block">
-              <div class="stat-val">Aug–Dec 2025</div>
-              <div class="stat-label">Best Marketing Head award</div>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Ivanios -->
-      <div class="case-card">
-        <img class="case-visual" src="./S PROFILE.pdf.svg" alt="Ivanios college campaign">
-        <div class="case-body">
-          <span class="case-tag">Social Media Management·Digital marketing</span>
-          <h3 class="case-name">Ivanios College — Calicut / Kollam</h3>
-          <p class="case-desc">Executed digital marketing, social media management, and content creation strategies focused on student admissions and brand awareness. Successfully contributed to filling two complete student batches through targeted lead generation.</p>
-          <div class="case-stats">
-            <div class="stat-block">
-              <div class="stat-val">2×</div>
-              <div class="stat-label">Batches at full capacity</div>
-            </div>
-            <div class="stat-block">
-              <div class="stat-val">2024–25</div>
-              <div class="stat-label">June</div>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Multiple Sectors -->
-      <div class="case-card">
-        <img class="case-visual" src="./Theater Poster.svg" alt="Freelance work">
-        <div class="case-body">
-          <span class="case-tag">Freelance Content Creation & Social Media Management</span>
-          <h3 class="case-name">Multiple Sectors</h3>
-          <p class="case-desc">2023–2024 · Managed digital marketing and social media campaigns for fashion brands, clothing labels, and restaurants across Kerala. Produced and directed reels, promotional videos, and brand storytelling content that drove client follower growth.</p>
-          <div class="case-stats">
-            <div class="stat-block">
-              <div class="stat-val">2022–2024</div>
-              <div class="stat-label">Multiple sectors</div>
-            </div>
-          </div>
-        </div>
-      </div>
-
-    </div>
-  </div>
-</div>
-
-<hr class="full-divider">
-
-<!-- EXPERIENCE -->
-<div id="experience">
-  <div class="section experience-grid">
-    <div>
-      <div class="section-label">Background</div>
-      <h2 class="section-title" style="margin-bottom:1.5rem;">Where I've<br>worked &amp; studied</h2>
-      <p class="skills-intro">
-        Results-driven Digital Marketing Manager &amp; Creative Director with 2+ years of hands-on experience in Meta Ads, Google Ads, performance marketing, content creation, and social media management across Education, Fashion, Lifestyle, Sustainability, and Events industries. Proven record of acquiring 900+ customers, filling student batches, and producing high-impact ad films and brand content.
-      </p>
-    </div>
-
-    <div class="timeline">
-      <div class="tl-item">
-        <span class="tl-period">2025 — Now</span>
-        <div class="tl-dot"></div>
-        <div class="tl-content">
-          <div class="tl-role">Digital Marketing Manager</div>
-          <div class="tl-org">Vruthi App</div>
-          <p class="tl-desc">End-to-end growth ownership: ad creative, audience targeting, analytics, and campaign optimisation across Meta and Google platforms.</p>
-        </div>
-      </div>
-      <div class="tl-item">
-        <span class="tl-period">2025</span>
-        <div class="tl-dot"></div>
-        <div class="tl-content">
-          <div class="tl-role">Creative Director &amp; Marketing Head</div>
-          <div class="tl-org">South India Fashion Show</div>
-          <p class="tl-desc">Event brand identity, high-end fashion film production, promotional campaign management, and creator team coordination.</p>
-        </div>
-      </div>
-      <div class="tl-item">
-        <span class="tl-period">2024 — 2025</span>
-        <div class="tl-dot"></div>
-        <div class="tl-content">
-          <div class="tl-role">Digital Marketing Head</div>
-          <div class="tl-org">Ivanios College</div>
-          <p class="tl-desc">Social media strategy, Meta ad funnel design, and enrollment-driven performance campaigns — resulting in two fully sold-out batches.</p>
-        </div>
-      </div>
-      <div class="tl-item">
-        <span class="tl-period">Education</span>
-        <div class="tl-dot"></div>
-        <div class="tl-content">
-          <div class="tl-role">B.Sc. Digital &amp; Cyber Forensic Science</div>
-          <div class="tl-org">Graduated</div>
-          <p class="tl-desc">.</p>
-        </div>
-      </div>
-    </div>
-  </div>
-</div>
-
-<hr class="full-divider">
-
-<!-- SKILLS -->
-<div class="section skills-layout">
+<section id="about"><div class="wrap ab">
+  <div class="fig" data-clip><img src="img.png" alt="Parthiv K, digital marketing manager and creative director" loading="lazy"></div>
   <div>
-    <div class="section-label">Core Competencies</div>
-    <h2 class="section-title" style="margin-bottom:1.5rem;">What I'm<br>great at</h2>
-    <p class="skills-intro">
-      Where <strong>cinematic storytelling</strong> meets <strong>performance data</strong>. 
-      I build content that looks good AND converts — with every decision backed by metrics.
-    </p>
+    <span class="lbl">About</span>
+    <h2 data-split style="margin:1.2rem 0 2rem">Creative by instinct. Strategic by <em>design.</em></h2>
+    <p class="lead" style="color:var(--ink)">I’m a Social Media Manager and Creative Director.</p>
+    <p class="lead" style="margin-top:1rem">I work at the intersection of creative storytelling and data-driven social strategy, helping brands build their online identity, grow engaged communities, and turn views into loyal customers. From planning content calendars and managing paid social ads to directing short-form videos and crafting scroll-stopping visuals, I love taking ideas from concept to execution.</p>
+    <div class="stats"><div><b data-count="2" data-suf="+">2+</b><span>years in digital marketing</span></div><div><b data-count="5" data-suf="+">5+</b><span>brands managed</span></div></div>
+    <h4>Skills</h4><div class="chips"><span>Meta Ads</span><span>Google Ads</span><span>Content Direction</span><span>Cinematography</span><span>Lead Generation</span><span>Video Editing</span><span>Team Leadership</span><span>Analytics</span></div>
+    <h4>Tools</h4><div class="chips"><span>DaVinci Resolve</span><span>Canva</span><span>Cameras</span><span>CapCut</span><span>Instagram</span></div>
+    <blockquote>Great ideas earn attention. Good strategy turns it into results.</blockquote>
   </div>
-  <div class="skill-list">
-    <div class="skill-row">
-      <span class="skill-name">Meta Ads Strategy</span>
-      <div class="skill-bar-track"><div class="skill-bar-fill" style="width:92%;--delay:0.1s"></div></div>
-    </div>
-    <div class="skill-row">
-      <span class="skill-name">Content Direction</span>
-      <div class="skill-bar-track"><div class="skill-bar-fill" style="width:95%;--delay:0.2s"></div></div>
-    </div>
-    <div class="skill-row">
-      <span class="skill-name">Cinematography</span>
-      <div class="skill-bar-track"><div class="skill-bar-fill" style="width:88%;--delay:0.3s"></div></div>
-    </div>
-    <div class="skill-row">
-      <span class="skill-name">Lead Generation</span>
-      <div class="skill-bar-track"><div class="skill-bar-fill" style="width:90%;--delay:0.4s"></div></div>
-    </div>
-    <div class="skill-row">
-      <span class="skill-name">Google Ads</span>
-      <div class="skill-bar-track"><div class="skill-bar-fill" style="width:80%;--delay:0.5s"></div></div>
-    </div>
-    <div class="skill-row">
-      <span class="skill-name">Video Editing</span>
-      <div class="skill-bar-track"><div class="skill-bar-fill" style="width:85%;--delay:0.6s"></div></div>
-    </div>
-    <div class="skill-row">
-      <span class="skill-name">Team Leadership</span>
-      <div class="skill-bar-track"><div class="skill-bar-fill" style="width:87%;--delay:0.7s"></div></div>
-    </div>
+</div></section>
+
+<section class="gr"><div class="wrap">
+  <div class="sh"><span class="lbl">Experience &amp; education</span></div>
+  <div class="tl">
+    <div data-f><time>2025 — Present</time><h3>Digital Marketing Manager</h3><p>Vruthi App</p></div>
+    <div data-f><time>2025</time><h3>Creative Director &amp; Marketing Head</h3><p>South India Fashion Show</p></div>
+    <div data-f><time>2024 — 2025</time><h3>Digital Marketing Head</h3><p>Ivanios College</p></div>
+    <div data-f><time>Education</time><h3>B.Sc. Digital and Cyber Forensic Science</h3><p></p></div>
+    <div data-f><time>Education</time><h3>MA Mass Communication &amp; Journalism</h3><p>Currently pursuing</p></div>
   </div>
-</div>
+</div></section>
+</main>
 
-<hr class="full-divider">
-
-<!-- TOOLKIT -->
-<div id="tools">
-  <div class="section">
-    <div class="section-label">Toolkit</div>
-    <h2 class="section-title">Tools &amp; Platforms</h2>
-    <div class="tools-grid">
-      <div class="tool-pill"><div class="tool-abbr">Pr</div><div><div class="tool-name">DaVinci Resolve</div><div class="tool-cat">Video Editing</div></div></div>
-      <div class="tool-pill"><div class="tool-abbr">Ma</div><div><div class="tool-name">Meta Ads Manager</div><div class="tool-cat">Paid Social</div></div></div>
-      <div class="tool-pill"><div class="tool-abbr">Ga</div><div><div class="tool-name">Google Ads</div><div class="tool-cat">Search &amp; Display</div></div></div>
-      <div class="tool-pill"><div class="tool-abbr">Cv</div><div><div class="tool-name">Canva</div><div class="tool-cat">Graphic Design</div></div></div>
-      <div class="tool-pill"><div class="tool-abbr">Cm</div><div><div class="tool-name">Cinema Cameras</div><div class="tool-cat">Production</div></div></div>
-      <div class="tool-pill"><div class="tool-abbr">An</div><div><div class="tool-name">Analytics Platforms</div><div class="tool-cat">Performance Tracking</div></div></div>
-      <div class="tool-pill"><div class="tool-abbr">Lg</div><div><div class="tool-name">Lead Gen Systems</div><div class="tool-cat">Conversion Funnels</div></div></div>
-      <div class="tool-pill"><div class="tool-abbr">Ig</div><div><div class="tool-name">Instagram / Reels</div><div class="tool-cat">Organic Social</div></div></div>
-    </div>
+<footer id="contact" class="dk ct"><div class="wrap" style="padding-block:clamp(5rem,11vw,10rem) 2rem">
+  <span class="lbl">Contact</span>
+  <h2 data-split style="margin:1.2rem 0 2rem">Have a good idea? Let's make it <em>happen.</em></h2>
+  <p class="lead" style="margin-bottom:2rem">Whether you're building a brand, launching a campaign or looking for creative direction, let's create something meaningful.</p>
+  <a class="btn ac mag" data-mailto href="#">Let's work together <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+  <div class="cg">
+    <div><small>Email</small><a data-mailto href="#" data-mail></a></div>
+    <div><small>Social</small><a href="https://instagram.com/parthiv_kanhan" target="_blank" rel="noopener">Instagram</a><a href="https://www.linkedin.com/in/parthiv-kanhan" target="_blank" rel="noopener">LinkedIn</a></div>
+    <div><small>Location</small><a>Kerala, India</a><a>© <span id="yr"></span> Parthiv K</a></div>
   </div>
-</div>
+</div></footer>
 
-<hr class="full-divider">
+<div id="lb" role="dialog" aria-modal="true" aria-label="Image viewer"><button class="x" id="lbx">Close</button><img id="lbi" alt=""><p class="lbl" id="lbc"></p><button class="pr" id="lbp" aria-label="Previous image">Prev</button><button class="nx" id="lbn" aria-label="Next image">Next</button></div>
 
-<!-- PHOTOGRAPHY SECTION -->
-<section class="photo-section" aria-label="Photography passion">
-  <div class="section-label">Passion &amp; Eye</div>
-  <h2 class="section-title">Through the <em>Lens</em></h2>
-  <p class="section-sub">
-    Photography as a natural extension of cinematic storytelling — light, composition, 
-    and the quiet geometry of human moments. Every frame a study in visual communication.
-  </p>
-
-  <div class="strip-wrapper" role="region" aria-label="Photography gallery — hover to pause">
-    <div class="strip-track" id="stripTrack">
-      <div class="photo-frame" data-caption="Golden hour portrait" data-idx="0">
-        <img src="./Run/201874413_203609298297474_6610898310703679386_n.jpg" alt="Photo 1" />
-        <div class="frame-overlay"><span class="frame-caption">Golden hour portrait</span></div>
-        <span class="frame-num">01</span>
-      </div>
-      <div class="photo-frame" data-caption="Street geometry" data-idx="1">
-        <img src="./Run/187645372_3836946796428718_2289344826805719851_n.jpg" alt="Photo 2" />
-        <div class="frame-overlay"><span class="frame-caption">Street geometry</span></div>
-        <span class="frame-num">02</span>
-      </div>
-      <div class="photo-frame" data-caption="Fashion editorial" data-idx="2">
-        <img src="./Run/198338353_3041215029498769_6424940206113570493_n.jpg" alt="Photo 3" />
-        <div class="frame-overlay"><span class="frame-caption">Fashion editorial</span></div>
-        <span class="frame-num">03</span>
-      </div>
-      <div class="photo-frame" data-caption="Available light" data-idx="3">
-        <img src="./Run/207984610_839011810367848_6831949059710565873_n.jpg" alt="Photo 4" />
-        <div class="frame-overlay"><span class="frame-caption">Available light</span></div>
-        <span class="frame-num">04</span>
-      </div>
-      <div class="photo-frame" data-caption="Landscape, long exposure" data-idx="4">
-        <img src="./Run/214330305_401994431227915_2213088061299899855_n.jpg" alt="Photo 5" />
-        <div class="frame-overlay"><span class="frame-caption">Landscape, long exposure</span></div>
-        <span class="frame-num">05</span>
-      </div>
-      <div class="photo-frame" data-caption="Architecture detail" data-idx="5">
-        <img src="./Run/241106969_598105428023560_8584313836111661162_n.jpg" alt="Photo 6" />
-        <div class="frame-overlay"><span class="frame-caption">Architecture detail</span></div>
-        <span class="frame-num">06</span>
-      </div>
-      <div class="photo-frame" data-caption="Behind the scenes" data-idx="6">
-        <img src="./Run/IMG_1203.PNG" alt="Photo 7" />
-        <div class="frame-overlay"><span class="frame-caption">Behind the scenes</span></div>
-        <span class="frame-num">07</span>
-      </div>
-      <div class="photo-frame" data-caption="Night city lights" data-idx="7">
-        <img src="./Run/IMG_1206.JPG.jpeg" alt="Photo 8" />
-        <div class="frame-overlay"><span class="frame-caption">Night city lights</span></div>
-        <span class="frame-num">08</span>
-      </div>
-      <div class="photo-frame" data-caption="Candid moment" data-idx="8">
-        <img src="./Run/648981201_18084402074244397_5589078708363104575_n.jpg" alt="Photo 9" />
-        <div class="frame-overlay"><span class="frame-caption">Candid moment</span></div>
-        <span class="frame-num">09</span>
-      </div>
-      <div class="photo-frame" data-caption="Event coverage" data-idx="9">
-        <img src="./Run/649524491_18070168664214750_126316477634770234_n.jpg" alt="Photo 10" />
-        <div class="frame-overlay"><span class="frame-caption">Event coverage</span></div>
-        <span class="frame-num">10</span>
-      </div>
-      <div class="photo-frame" data-caption="Event coverage" data-idx="10">
-        <img src="./Run/IMG_1199.JPEG" alt="Photo 11" />
-        <div class="frame-overlay"><span class="frame-caption">Event coverage</span></div>
-        <span class="frame-num">11</span>
-      </div>
-      <div class="photo-frame" data-caption="Event coverage" data-idx="11">
-        <img src="./Run/IMG_1204.PNG" alt="Photo 12" />
-        <div class="frame-overlay"><span class="frame-caption">Event coverage</span></div>
-        <span class="frame-num">12</span>
-      </div>
-    </div>
-  </div>
-
-  <div class="scroll-hint">
-    <div class="hint-dot"></div>
-    Auto-scrolling · Hover to pause · Tap to expand
-  </div>
-
-  <div class="stats-row">
-    <div class="stat-block">
-      <div class="stat-val">5+</div>
-      <div class="stat-label">Years behind the camera</div>
-    </div>
-    <div class="stat-block">
-      <div class="stat-val">Portrait / Macro</div>
-      <div class="stat-label">Primary genre</div>
-    </div>
-    <div class="stat-block">
-      <div class="stat-val">Sony</div>
-      <div class="stat-label">Preferred gear</div>
-    </div>
-  </div>
-</section>
-
-<!-- LIGHTBOX -->
-<div class="lightbox" id="lightbox">
-  <button class="lb-close" id="lbClose">ESC · CLOSE</button>
-  <button class="lb-nav lb-prev" id="lbPrev">&#8592;</button>
-  <img id="lbImg" src="" alt="">
-  <p class="lb-caption" id="lbCaption"></p>
-  <button class="lb-nav lb-next" id="lbNext">&#8594;</button>
-</div>
-
-<!-- CONTACT -->
-<div id="contact" class="contact-band">
-  <h2>Let's build<br>something <em>great.</em></h2>
-  <div class="contact-links">
-    <a href="mailto:your@email.com" class="contact-link primary">
-      <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M1 3l6 4 6-4M1 3v8h12V3H1z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      Send a message
-    </a>
-    <a href="https://instagram.com/parthiv_kanhan" target="_blank" rel="noopener" class="contact-link">Instagram</a>
-    <a href="https://www.linkedin.com/in/parthiv-kanhan" target="_blank" rel="noopener" class="contact-link">LinkedIn</a>
-  </div>
-</div>
-
-<footer>
-  <span>© 2026 Parthiv K</span>
-  <span>Social Media Strategist · Creative Director · Content Creator</span>
-</footer>
-
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
 <script>
-  /* ── Mobile nav ── */
-  function toggleMobileNav() {
-    document.getElementById('mobileNav').classList.toggle('open');
-  }
-  function closeMobileNav() {
-    document.getElementById('mobileNav').classList.remove('open');
-  }
+/* ===== EDIT ME ===== */
+const EMAIL='peterkrizorpk@gmail.com';
+const PHOTOS=['201874413_203609298297474_6610898310703679386_n.jpg','187645372_3836946796428718_2289344826805719851_n.jpg','198338353_3041215029498769_6424940206113570493_n.jpg','207984610_839011810367848_6831949059710565873_n.jpg','214330305_401994431227915_2213088061299899855_n.jpg','241106969_598105428023560_8584313836111661162_n.jpg','IMG_1203.PNG','IMG_1206.JPG.jpeg','648981201_18084402074244397_5589078708363104575_n.jpg','649524491_18070168664214750_126316477634770234_n.jpg','IMG_1199.JPEG','IMG_1204.PNG'];
+const FILMS=[['MWo8UYNV0xQ','Manantheri Palayankodu Bhagavathy Kavu'],['9NP5VscvEP0','Life Through the Banana Fields of Mananthavady'],['JTIH-qdCncI','The Story of Alappuzha Beach'],['ViWN90IcBM8','Ignoring Waste Is Easy',15],['YSek8rBJIKA','Vruthi: Responsibility for Waste',15],['L_8Nf_pszAE','Surendran',15],['AN0CIOxuWwQ','Fashion Film'],['wYdvdJ7nAJI','Fashion Film']];
+/* ==================== */
+const $=s=>document.querySelector(s)||document.createElement('div'),$$=s=>[...document.querySelectorAll(s)];
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches,G=!reduce&&window.gsap&&window.ScrollTrigger;
+const fmt=n=>n.toLocaleString('en-IN');
+$$('[data-mail]').forEach(e=>e.textContent=EMAIL);$$('[data-mailto]').forEach(e=>e.href='mailto:'+EMAIL);$('#yr').textContent=new Date().getFullYear();
 
-  /* ── Tab switcher ── */
-  function switchTab(e, id) {
-    document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
-    document.querySelectorAll('.media-panel').forEach(p => p.classList.remove('active'));
-    e.target.classList.add('active');
-    document.getElementById('tab-' + id).classList.add('active');
-  }
+/* build: films, photos, reels */
+$('#fgrid').innerHTML=FILMS.map((f,i)=>`<div><button class="vid" data-id="${f[0]}" data-s="${f[2]||0}" aria-label="Play ${f[1]}"><img src="https://i.ytimg.com/vi/${f[0]}/hqdefault.jpg" alt="" loading="lazy"><span class="play">Play</span></button><p class="fc"><span>${String(i+1).padStart(2,'0')}</span>${f[1]}</p></div>`).join('');
+$('#mas').innerHTML=PHOTOS.map((p,i)=>`<figure data-lb="s" data-clip tabindex="0"><img src="Run/${p}" alt="Photograph ${i+1}" loading="lazy"><figcaption>Frame ${String(i+1).padStart(2,'0')}</figcaption></figure>`).join('');
 
-  /* ── Photo strip cloning ── */
-  const track = document.getElementById('stripTrack');
-  const origFrames = Array.from(track.children);
-  origFrames.forEach(f => {
-    const clone = f.cloneNode(true);
-    clone.setAttribute('aria-hidden', 'true');
-    track.appendChild(clone);
-  });
+/* video loading */
+function mount(el,id,s,label){const q=`autoplay=1&rel=0${s?'&start='+s:''}`;el.insertAdjacentHTML('beforeend',`<iframe src="https://www.youtube-nocookie.com/embed/${id}?${q}" title="${label}" allow="autoplay;fullscreen;picture-in-picture" allowfullscreen></iframe>`);el.querySelectorAll('.play,.rt').forEach(x=>x.remove());el.disabled=true}
+$('#reel').onclick=e=>mount(e.currentTarget,'AN0CIOxuWwQ',0,'Featured showreel');
+$$('.vid').forEach(b=>b.onclick=()=>mount(b,b.dataset.id,b.dataset.s,b.getAttribute('aria-label')));
 
-  /* ── Lightbox ── */
-  const lb       = document.getElementById('lightbox');
-  const lbImg    = document.getElementById('lbImg');
-  const lbCap    = document.getElementById('lbCaption');
-  let current    = 0;
+/* menu */
+const mbtn=$('#mbtn');function menu(o){document.body.classList.toggle('menu-open',o);mbtn.setAttribute('aria-expanded',o);mbtn.firstChild.textContent=o?'Close ':'Menu ';window.lenis&&(o?lenis.stop():lenis.start());document.body.style.overflow=o?'hidden':''}
+mbtn.onclick=()=>menu(!document.body.classList.contains('menu-open'));$('#menu').onclick=e=>e.target.closest('a')&&menu(false);
 
-  function hasImage(frame) {
-    const img = frame.querySelector('img');
-    return img && img.src && img.src !== window.location.href && !img.src.endsWith('/');
-  }
+/* services */
+$$('.svc>button').forEach(b=>b.onclick=()=>{const s=b.parentElement,o=!s.classList.contains('open');$$('.svc').forEach(x=>{x.classList.remove('open');x.firstElementChild.setAttribute('aria-expanded',false)});if(o){s.classList.add('open');b.setAttribute('aria-expanded',true)}});
 
-  function openLB(idx) {
-    const frame = origFrames[idx];
-    if (!hasImage(frame)) return;
-    current = idx;
-    lbImg.src = frame.querySelector('img').src;
-    lbImg.alt = frame.querySelector('img').alt;
-    lbCap.textContent = frame.dataset.caption || '';
-    lb.classList.add('open');
-    document.body.style.overflow = 'hidden';
-  }
+/* lightbox */
+const lb=$('#lb');let grp=[],ci=0,last;
+function show(i){ci=(i+grp.length)%grp.length;const f=grp[ci],im=f.querySelector('img');$('#lbi').src=im.currentSrc||im.src;$('#lbi').alt=im.alt;$('#lbc').textContent=`${ci+1} / ${grp.length}`}
+function openLb(f){last=f;grp=$$(`[data-lb="${f.dataset.lb}"]`);lb.classList.add('open');show(grp.indexOf(f));$('#lbx').focus();window.lenis&&lenis.stop()}
+function closeLb(){lb.classList.remove('open');window.lenis&&lenis.start();last&&last.focus&&last.focus()}
+$$('[data-lb]').forEach(f=>{f.onclick=()=>openLb(f);f.onkeydown=e=>{if(e.key==='Enter')openLb(f)}});
+$('#lbx').onclick=closeLb;$('#lbp').onclick=()=>show(ci-1);$('#lbn').onclick=()=>show(ci+1);lb.onclick=e=>e.target===lb&&closeLb();
+addEventListener('keydown',e=>{if(e.key==='Escape'){menu(false);lb.classList.contains('open')&&closeLb()}if(!lb.classList.contains('open'))return;if(e.key==='ArrowLeft')show(ci-1);if(e.key==='ArrowRight')show(ci+1)});
 
-  function closeLB() {
-    lb.classList.remove('open');
-    document.body.style.overflow = '';
-  }
+/* poster marquee: right to left, seamless, pauses on hover */
+const mt=$('#mtrack'),orig=[...mt.children];let mqT;
+function marq(){mt.querySelectorAll('[data-clone]').forEach(c=>c.remove());if(reduce)return;
+ const sw=orig.reduce((a,f)=>a+f.offsetWidth+parseFloat(getComputedStyle(f).marginRight),0);if(!sw)return;
+ const reps=Math.max(1,Math.ceil(innerWidth/sw));
+ for(let k=0;k<2*reps-1;k++)orig.forEach(f=>{const c=f.cloneNode(true);c.dataset.clone=1;c.removeAttribute('data-lb');c.setAttribute('aria-hidden','true');c.tabIndex=-1;c.onclick=()=>openLb(f);mt.appendChild(c)});
+ mt.style.setProperty('--shift',-reps*sw+'px');mt.style.animationDuration=(reps*sw/45)+'s'}
+marq();addEventListener('load',marq);addEventListener('resize',()=>{clearTimeout(mqT);mqT=setTimeout(marq,200)});
 
-  function navigate(dir) {
-    let next = current + dir;
-    for (let i = 0; i < origFrames.length; i++) {
-      const idx = ((next % origFrames.length) + origFrames.length) % origFrames.length;
-      if (hasImage(origFrames[idx])) { openLB(idx); return; }
-      next += dir;
-    }
-  }
+/* nav state + active section */
+const nav=$('#nav');const onS=()=>nav.classList.toggle('s',scrollY>40);addEventListener('scroll',onS,{passive:true});onS();
+const secs=['work','services','films','about'].map(id=>document.getElementById(id)).filter(Boolean);
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)$$('.links a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id))}),{rootMargin:'-45% 0px -50% 0px'});secs.forEach(s=>io.observe(s));
 
-  track.addEventListener('click', e => {
-    const frame = e.target.closest('.photo-frame');
-    if (!frame || frame.getAttribute('aria-hidden')) return;
-    openLB(+frame.dataset.idx);
-  });
+/* instagram counter fallback */
 
-  document.getElementById('lbClose').addEventListener('click', closeLB);
-  document.getElementById('lbPrev').addEventListener('click', e => { e.stopPropagation(); navigate(-1); });
-  document.getElementById('lbNext').addEventListener('click', e => { e.stopPropagation(); navigate(1); });
-  lb.addEventListener('click', e => { if (e.target === lb) closeLB(); });
+/* ===== motion ===== */
+function split(el){(function w(n){[...n.childNodes].forEach(c=>{if(c.nodeType===3){const f=document.createDocumentFragment();c.textContent.split(/(\s+)/).forEach(t=>{if(!t.trim()){f.append(t);return}const o=document.createElement('span'),i=document.createElement('span');o.className='w';i.textContent=t;o.append(i);f.append(o)});c.replaceWith(f)}else w(c)})})(el)}
+if(G){
+ gsap.registerPlugin(ScrollTrigger);
+ const lenis=new Lenis({duration:1.1,smoothWheel:true});window.lenis=lenis;
+ lenis.on('scroll',ScrollTrigger.update);gsap.ticker.add(t=>lenis.raf(t*1000));gsap.ticker.lagSmoothing(0);
+ $$('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{const h=a.getAttribute('href');if(h.length<2)return;const t=document.querySelector(h);if(t){e.preventDefault();if(document.body.classList.contains('menu-open'))menu(false);lenis.scrollTo(t,{offset:-70,force:true})}}));
 
-  document.addEventListener('keydown', e => {
-    if (!lb.classList.contains('open')) return;
-    if (e.key === 'Escape') closeLB();
-    if (e.key === 'ArrowLeft') navigate(-1);
-    if (e.key === 'ArrowRight') navigate(1);
-  });
-
-  /* ── Touch swipe for lightbox ── */
-  let touchStartX = 0;
-  lb.addEventListener('touchstart', e => { touchStartX = e.changedTouches[0].screenX; }, { passive: true });
-  lb.addEventListener('touchend', e => {
-    const diff = touchStartX - e.changedTouches[0].screenX;
-    if (Math.abs(diff) > 50) navigate(diff > 0 ? 1 : -1);
-  });
-
-  /* ── LOADING SCREEN ──────────────────────────────────────────────
-     Film-leader countdown that ties back to the cinematography brief:
-     an SVG arc "develops" from 0 to 100%, tracking real asset load
-     progress blended with a minimum on-screen time so it never
-     feels like a flash. Reduced-motion users skip straight to 100%. */
-  (function () {
-    const loader   = document.getElementById('loader');
-    const arc      = document.getElementById('loaderArc');
-    const pctLabel = document.getElementById('loaderPct');
-    const CIRC     = 452; // 2 * PI * r(72), matches stroke-dasharray
-    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-    let displayed = 0;
-    let target = 0;
-    let windowLoaded = false;
-    const minVisibleMs = reduceMotion ? 0 : 900;
-    const startTime = Date.now();
-
-    function paint(pct) {
-      const clamped = Math.max(0, Math.min(100, pct));
-      arc.style.strokeDashoffset = String(CIRC - (CIRC * clamped) / 100);
-      pctLabel.firstChild.textContent = String(Math.round(clamped)).padStart(2, '0');
-    }
-
-    function tick() {
-      // Ease displayed value toward target so the counter never jumps.
-      displayed += (target - displayed) * 0.12;
-      if (target - displayed < 0.3) displayed = target;
-      paint(displayed);
-
-      const elapsed = Date.now() - startTime;
-      const canFinish = windowLoaded && elapsed >= minVisibleMs;
-
-      if (canFinish && displayed >= 99.5) {
-        paint(100);
-        loader.classList.add('hide');
-        document.documentElement.classList.remove('is-loading');
-        setTimeout(() => loader.remove(), 750);
-        return;
-      }
-      requestAnimationFrame(tick);
-    }
-
-    // Advance target toward (but not touching) 90% while resources load.
-    let progressTimer = setInterval(() => {
-      if (target < 90) target += (90 - target) * 0.08 + 0.4;
-    }, 90);
-
-    window.addEventListener('load', () => {
-      windowLoaded = true;
-      clearInterval(progressTimer);
-      target = 100;
-    });
-
-    if (reduceMotion) {
-      target = 100; windowLoaded = true;
-      paint(100);
-      loader.classList.add('hide');
-      document.documentElement.classList.remove('is-loading');
-      setTimeout(() => loader.remove(), 400);
-    } else {
-      requestAnimationFrame(tick);
-    }
-
-    // Safety net: never let the loader trap a visitor if something hangs.
-    setTimeout(() => {
-      windowLoaded = true;
-      target = 100;
-    }, 6000);
-  })();
-
-  /* ── SCROLL REVEAL ── */
-  (function () {
-    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    if (reduceMotion) return;
-
-    const groups = [
-      { selector: '.case-card', parentStagger: true },
-      { selector: '.tl-item', parentStagger: true },
-      { selector: '.tool-pill', parentStagger: true },
-      { selector: '.video-card', parentStagger: true },
-      { selector: '.section-label', parentStagger: false },
-      { selector: '.section-title', parentStagger: false },
-      { selector: '.skills-intro', parentStagger: false },
-      { selector: '.section-sub', parentStagger: false },
-      { selector: '.stats-row', parentStagger: false }
-    ];
-
-    const targets = [];
-    groups.forEach(g => {
-      document.querySelectorAll(g.selector).forEach((el, i) => {
-        el.classList.add('reveal');
-        el.style.transitionDelay = g.parentStagger ? `${Math.min(i, 6) * 0.08}s` : '0s';
-        targets.push(el);
-      });
-    });
-
-    const io = new IntersectionObserver((entries) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('in-view');
-          io.unobserve(entry.target);
-        }
-      });
-    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
-
-    targets.forEach(el => io.observe(el));
-  })();
-
-  /* ── Subtle hero background-text parallax on pointer move ── */
-  (function () {
-    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    const bgText = document.querySelector('.hero-bg-text');
-    if (reduceMotion || !bgText || window.matchMedia('(pointer: coarse)').matches) return;
-
-    document.querySelector('.hero').addEventListener('mousemove', (e) => {
-      const x = (e.clientX / window.innerWidth - 0.5) * 14;
-      const y = (e.clientY / window.innerHeight - 0.5) * 14;
-      bgText.style.transform = `translate(calc(-50% + ${x}px), calc(-50% + ${y}px))`;
-    });
-  })();
+ $$('[data-split]').forEach(h=>{split(h);const hero=h.closest('.hero');
+  gsap.from(h.querySelectorAll('.w>span'),{yPercent:110,duration:1,ease:'power4.out',stagger:.07,delay:hero?.15:0,scrollTrigger:hero?null:{trigger:h,start:'top 88%'}})});
+ gsap.from('.hmeta,.hero .lbl,.tag',{opacity:0,y:24,duration:.9,stagger:.12,delay:.6,ease:'power3.out'});
+ gsap.from('.hfig .pt',{clipPath:'inset(100% 0 0 0)',duration:1.3,ease:'power4.inOut',delay:.1});
+ const mm=gsap.matchMedia();mm.add('(min-width:860px)',()=>{
+  gsap.to('[data-hpt]',{yPercent:-6,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}});
+  gsap.to('[data-hbg]',{yPercent:10,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}});
+  gsap.to('.hero h1',{yPercent:-8,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}});});
+ $$('[data-clip]').forEach(el=>gsap.from(el,{clipPath:'inset(0 0 100% 0)',duration:1.2,ease:'power3.out',scrollTrigger:{trigger:el,start:'top 88%'}}));
+ $$('[data-px]').forEach(im=>gsap.fromTo(im,{yPercent:-4},{yPercent:4,ease:'none',scrollTrigger:{trigger:im.parentElement,scrub:true}}));
+ $$('[data-f]').forEach(el=>gsap.from(el,{opacity:0,y:40,duration:1,ease:'power3.out',scrollTrigger:{trigger:el,start:'top 88%'}}));
+ $$('[data-count]').forEach(el=>{const to=+el.dataset.count,o={v:0};ScrollTrigger.create({trigger:el,start:'top 90%',once:true,onEnter:()=>gsap.to(o,{v:to,duration:1.8,ease:'power2.out',onUpdate:()=>el.textContent=fmt(Math.round(o.v))+el.dataset.suf})});el.textContent='0'+el.dataset.suf});
+ /* magnetic */
+ if(matchMedia('(hover:hover) and (pointer:fine)').matches)$$('.mag').forEach(b=>{const x=gsap.quickTo(b,'x',{duration:.4,ease:'power3'}),y=gsap.quickTo(b,'y',{duration:.4,ease:'power3'});
+  b.addEventListener('mousemove',e=>{const r=b.getBoundingClientRect();x((e.clientX-r.left-r.width/2)*.22);y((e.clientY-r.top-r.height/2)*.3)});b.addEventListener('mouseleave',()=>{x(0);y(0)})});
+ addEventListener('load',()=>ScrollTrigger.refresh());
+}
 </script>
 </body>
 </html>
